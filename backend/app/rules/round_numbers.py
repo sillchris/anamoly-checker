@@ -14,7 +14,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from decimal import Decimal
 
-from app.rules.duplicates import Transaction
+from app.models import Transaction
 
 # Checked from largest to smallest so each flag reports its roundest unit.
 DEFAULT_UNITS: tuple[Decimal, ...] = (

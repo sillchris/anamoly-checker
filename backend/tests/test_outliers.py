@@ -1,7 +1,7 @@
 from datetime import date
 from decimal import Decimal
 
-from app.rules.duplicates import Transaction
+from app.models import Transaction
 from app.rules.outliers import find_outliers
 
 

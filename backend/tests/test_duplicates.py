@@ -3,7 +3,8 @@ from decimal import Decimal
 
 import pytest
 
-from app.rules.duplicates import Transaction, find_duplicates_hash, find_duplicates_naive
+from app.models import Transaction
+from app.rules.duplicates import find_duplicates_hash, find_duplicates_naive
 
 IMPLEMENTATIONS = [find_duplicates_naive, find_duplicates_hash]
 

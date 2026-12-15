@@ -11,18 +11,11 @@ insensitive), the same amount, and the same posting date.
 from __future__ import annotations
 
 from collections import defaultdict
-from dataclasses import dataclass
 from datetime import date
 from decimal import Decimal
 from itertools import combinations
 
-
-@dataclass(frozen=True)
-class Transaction:
-    id: int
-    vendor: str
-    amount: Decimal
-    posted: date
+from app.models import Transaction
 
 
 def _key(t: Transaction) -> tuple[str, Decimal, date]:

@@ -1,7 +1,7 @@
 from datetime import date
 from decimal import Decimal
 
-from app.rules.duplicates import Transaction
+from app.models import Transaction
 from app.rules.round_numbers import find_round_numbers
 
 

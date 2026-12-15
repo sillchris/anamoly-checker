@@ -16,8 +16,8 @@ from dataclasses import dataclass
 from decimal import Decimal
 from statistics import quantiles
 
+from app.models import Transaction
 from app.rules.common import normalize_vendor
-from app.rules.duplicates import Transaction
 
 
 @dataclass(frozen=True)
