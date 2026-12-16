@@ -1,0 +1,1991 @@
+id,vendor,amount,posted
+1,Harbor Legal LLP,8496.28,2025-01-01
+2,Keystone Insurance,2299.29,2025-01-01
+3,Sterling Courier,94.68,2025-01-01
+4,Sterling Courier,118.43,2025-01-01
+5,Sterling Courier,94.68,2025-01-01
+6,Evergreen Landscaping,606.86,2025-01-02
+7,Greenfield Utilities,759.00,2025-01-03
+8,Redwood Printing,265.70,2025-01-03
+9,Lakeside Travel,595.77,2025-01-03
+10,Maple Maintenance,309.12,2025-01-03
+11,Sterling Courier,118.73,2025-01-03
+12,Evergreen Landscaping,326.35,2025-01-03
+13,Pioneer IT Support,1395.34,2025-01-04
+14,Orion Software Licenses,1161.92,2025-01-04
+15,Lakeside Travel,233.37,2025-01-04
+16,Lakeside Travel,695.67,2025-01-04
+17,Lakeside Travel,1493.87,2025-01-04
+18,Maple Maintenance,284.02,2025-01-04
+19,Vertex Consulting,6885.18,2025-01-04
+20,Sterling Courier,58.44,2025-01-04
+21,Northwind Office Supply,187.11,2025-01-05
+22,Pioneer IT Support,1576.47,2025-01-05
+23,Greenfield Utilities,587.62,2025-01-05
+24,Harbor Legal LLP,3709.19,2025-01-05
+25,Keystone Insurance,2589.71,2025-01-05
+26,Redwood Printing,335.03,2025-01-05
+27,Cobalt Security,2271.56,2025-01-05
+28,Vertex Consulting,8058.63,2025-01-05
+29,Northwind Office Supply,277.19,2025-01-06
+30,Greenfield Utilities,1004.05,2025-01-06
+31,Redwood Printing,520.98,2025-01-06
+32,Lakeside Travel,349.15,2025-01-06
+33,Harbor Legal LLP,6778.77,2025-01-07
+34,Harbor Legal LLP,6956.45,2025-01-07
+35,Redwood Printing,255.53,2025-01-07
+36,Orion Software Licenses,836.58,2025-01-07
+37,Lakeside Travel,566.93,2025-01-07
+38,Bluebird Catering,301.94,2025-01-08
+39,Pioneer IT Support,1671.87,2025-01-08
+40,Lakeside Travel,572.44,2025-01-08
+41,Cobalt Security,1653.86,2025-01-08
+42,Vertex Consulting,6863.94,2025-01-08
+43,Sterling Courier,42.98,2025-01-08
+44,Atlas Freight,3007.83,2025-01-09
+45,Pioneer IT Support,1594.94,2025-01-09
+46,Pioneer IT Support,1397.10,2025-01-09
+47,Harbor Legal LLP,9860.16,2025-01-09
+48,Orion Software Licenses,1273.06,2025-01-09
+49,Evergreen Landscaping,451.40,2025-01-09
+50,Atlas Freight,3604.34,2025-01-10
+51,Keystone Insurance,2688.15,2025-01-10
+52,Cobalt Security,1918.39,2025-01-10
+53,Cobalt Security,1859.97,2025-01-10
+54,Fabrico Supplies,4834.31,2025-01-10
+55,Northwind Office Supply,160.36,2025-01-11
+56,Atlas Freight,3906.86,2025-01-11
+57,Redwood Printing,358.35,2025-01-11
+58,Fabrico Supplies,4956.06,2025-01-11
+59,Cobalt Security,1803.76,2025-01-12
+60,Maple Maintenance,202.79,2025-01-12
+61,Fabrico Supplies,4889.24,2025-01-12
+62,Fabrico Supplies,4842.65,2025-01-12
+63,Bluebird Catering,322.85,2025-01-13
+64,Vertex Consulting,12899.84,2025-01-13
+65,Northwind Office Supply,141.03,2025-01-14
+66,Bluebird Catering,499.13,2025-01-14
+67,Greenfield Utilities,509.78,2025-01-14
+68,Redwood Printing,225.14,2025-01-14
+69,Cobalt Security,2262.79,2025-01-14
+70,Evergreen Landscaping,692.27,2025-01-14
+71,Summit Cleaning Services,1149.01,2025-01-15
+72,Summit Cleaning Services,906.05,2025-01-15
+73,Greenfield Utilities,841.92,2025-01-15
+74,Lakeside Travel,3352.05,2025-01-15
+75,Vertex Consulting,8995.74,2025-01-15
+76,Fabrico Supplies,4828.49,2025-01-15
+77,Greenfield Utilities,677.51,2025-01-16
+78,Harbor Legal LLP,7265.48,2025-01-16
+79,Orion Software Licenses,1010.83,2025-01-16
+80,Lakeside Travel,254.64,2025-01-16
+81,Pioneer IT Support,1195.25,2025-01-17
+82,Greenfield Utilities,1090.21,2025-01-17
+83,Cobalt Security,1646.15,2025-01-17
+84,Maple Maintenance,341.08,2025-01-17
+85,Vertex Consulting,10266.24,2025-01-17
+86,Sterling Courier,128.69,2025-01-17
+87,Evergreen Landscaping,782.60,2025-01-17
+88,Atlas Freight,3788.33,2025-01-18
+89,Keystone Insurance,2202.68,2025-01-18
+90,Cobalt Security,1811.71,2025-01-18
+91,Fabrico Supplies,4877.19,2025-01-18
+92,Northwind Office Supply,198.19,2025-01-19
+93,Summit Cleaning Services,994.86,2025-01-19
+94,Orion Software Licenses,974.64,2025-01-19
+95,Vertex Consulting,9772.95,2025-01-19
+96,Fabrico Supplies,4922.92,2025-01-19
+97,Pioneer IT Support,1562.52,2025-01-20
+98,Redwood Printing,200.08,2025-01-20
+99,Vertex Consulting,9165.14,2025-01-20
+100,Sterling Courier,169.49,2025-01-20
+101,Orion Software Licenses,1285.33,2025-01-21
+102,Orion Software Licenses,1383.72,2025-01-21
+103,Maple Maintenance,315.81,2025-01-21
+104,Sterling Courier,104.19,2025-01-21
+105,Sterling Courier,62.12,2025-01-21
+106,Evergreen Landscaping,642.93,2025-01-21
+107,Summit Cleaning Services,1132.38,2025-01-22
+108,Bluebird Catering,1036.44,2025-01-22
+109,Harbor Legal LLP,3950.72,2025-01-22
+110,Orion Software Licenses,1342.64,2025-01-22
+111,Lakeside Travel,1102.37,2025-01-22
+112,Cobalt Security,1789.84,2025-01-22
+113,Maple Maintenance,465.50,2025-01-22
+114,Sterling Courier,83.85,2025-01-22
+115,Fabrico Supplies,4922.42,2025-01-22
+116,Northwind Office Supply,262.18,2025-01-23
+117,Atlas Freight,3611.21,2025-01-23
+118,Pioneer IT Support,1567.46,2025-01-23
+119,Greenfield Utilities,767.82,2025-01-23
+120,Keystone Insurance,2182.80,2025-01-23
+121,Maple Maintenance,359.49,2025-01-23
+122,Vertex Consulting,6604.84,2025-01-23
+123,Sterling Courier,94.86,2025-01-23
+124,Redwood Printing,311.55,2025-01-24
+125,Northwind Office Supply,180.81,2025-01-25
+126,Atlas Freight,1879.17,2025-01-25
+127,Redwood Printing,320.14,2025-01-25
+128,Evergreen Landscaping,504.54,2025-01-25
+129,Summit Cleaning Services,798.16,2025-01-26
+130,Keystone Insurance,2741.65,2025-01-26
+131,Maple Maintenance,256.95,2025-01-26
+132,Sterling Courier,75.50,2025-01-26
+133,Fabrico Supplies,4961.85,2025-01-26
+134,Northwind Office Supply,170.89,2025-01-27
+135,Summit Cleaning Services,942.14,2025-01-27
+136,Bluebird Catering,622.46,2025-01-27
+137,Pioneer IT Support,1716.12,2025-01-27
+138,Keystone Insurance,1965.21,2025-01-27
+139,Cobalt Security,1715.38,2025-01-27
+140,Fabrico Supplies,4932.09,2025-01-27
+141,Summit Cleaning Services,961.57,2025-01-28
+142,Greenfield Utilities,787.47,2025-01-28
+143,Harbor Legal LLP,5061.98,2025-01-28
+144,Redwood Printing,231.59,2025-01-28
+145,Maple Maintenance,488.37,2025-01-28
+146,Sterling Courier,55.97,2025-01-28
+147,Fabrico Supplies,4951.80,2025-01-28
+148,Northwind Office Supply,130.02,2025-01-29
+149,Atlas Freight,2470.01,2025-01-29
+150,Pioneer IT Support,1262.98,2025-01-29
+151,Keystone Insurance,2489.69,2025-01-29
+152,Sterling Courier,84.01,2025-01-29
+153,Evergreen Landscaping,453.69,2025-01-29
+154,Vertex Consulting,9000.00,2025-01-29
+155,Fabrico Supplies,4948.62,2025-01-29
+156,Fabrico Supplies,4963.95,2025-01-29
+157,Northwind Office Supply,264.16,2025-01-30
+158,Bluebird Catering,351.51,2025-01-30
+159,Evergreen Landscaping,630.95,2025-01-30
+160,Pioneer IT Support,1449.59,2025-01-31
+161,Greenfield Utilities,664.89,2025-01-31
+162,Sterling Courier,50.93,2025-01-31
+163,Northwind Office Supply,216.80,2025-02-01
+164,Orion Software Licenses,1268.21,2025-02-01
+165,Vertex Consulting,6852.04,2025-02-01
+166,Northwind Office Supply,223.57,2025-02-02
+167,Harbor Legal LLP,8101.17,2025-02-02
+168,Redwood Printing,222.66,2025-02-02
+169,Sterling Courier,108.01,2025-02-02
+170,Fabrico Supplies,4877.95,2025-02-02
+171,Orion Software Licenses,1211.87,2025-02-03
+172,Fabrico Supplies,4849.58,2025-02-03
+173,Redwood Printing,165.25,2025-02-04
+174,Maple Maintenance,211.20,2025-02-04
+175,Maple Maintenance,109.77,2025-02-04
+176,Maple Maintenance,241.49,2025-02-04
+177,Summit Cleaning Services,966.84,2025-02-05
+178,Harbor Legal LLP,8067.48,2025-02-05
+179,Cobalt Security,2313.23,2025-02-05
+180,Sterling Courier,115.55,2025-02-05
+181,Sterling Courier,93.22,2025-02-05
+182,Orion Software Licenses,1095.68,2025-02-06
+183,Vertex Consulting,9736.22,2025-02-06
+184,Northwind Office Supply,158.78,2025-02-07
+185,Bluebird Catering,397.34,2025-02-07
+186,Bluebird Catering,451.63,2025-02-07
+187,Atlas Freight,3189.01,2025-02-07
+188,Greenfield Utilities,806.77,2025-02-07
+189,Harbor Legal LLP,4276.44,2025-02-07
+190,Orion Software Licenses,1416.46,2025-02-07
+191,Orion Software Licenses,1271.66,2025-02-07
+192,Sterling Courier,107.50,2025-02-07
+193,Summit Cleaning Services,865.36,2025-02-08
+194,Bluebird Catering,563.83,2025-02-08
+195,Greenfield Utilities,816.67,2025-02-08
+196,Greenfield Utilities,663.48,2025-02-08
+197,Keystone Insurance,2299.28,2025-02-08
+198,Keystone Insurance,2870.23,2025-02-08
+199,Fabrico Supplies,4960.99,2025-02-08
+200,Atlas Freight,2870.14,2025-02-09
+201,Pioneer IT Support,1445.50,2025-02-09
+202,Greenfield Utilities,706.62,2025-02-09
+203,Cobalt Security,1889.63,2025-02-09
+204,Sterling Courier,88.71,2025-02-09
+205,Northwind Office Supply,244.14,2025-02-10
+206,Bluebird Catering,503.53,2025-02-10
+207,Atlas Freight,3113.03,2025-02-10
+208,Atlas Freight,3274.41,2025-02-10
+209,Atlas Freight,3229.11,2025-02-10
+210,Greenfield Utilities,696.68,2025-02-10
+211,Greenfield Utilities,1041.09,2025-02-10
+212,Lakeside Travel,1022.68,2025-02-10
+213,Vertex Consulting,25904.90,2025-02-10
+214,Northwind Office Supply,93.21,2025-02-11
+215,Summit Cleaning Services,950.23,2025-02-11
+216,Atlas Freight,3202.88,2025-02-11
+217,Greenfield Utilities,596.67,2025-02-11
+218,Keystone Insurance,2216.06,2025-02-11
+219,Sterling Courier,137.82,2025-02-11
+220,Fabrico Supplies,4852.07,2025-02-11
+221,Greenfield Utilities,1075.03,2025-02-12
+222,Harbor Legal LLP,9241.40,2025-02-12
+223,Harbor Legal LLP,4232.40,2025-02-12
+224,Cobalt Security,2120.99,2025-02-12
+225,Sterling Courier,103.92,2025-02-12
+226,Fabrico Supplies,4963.32,2025-02-12
+227,Fabrico Supplies,4859.61,2025-02-12
+228,Atlas Freight,2920.08,2025-02-13
+229,Keystone Insurance,2720.41,2025-02-13
+230,Cobalt Security,1442.10,2025-02-13
+231,Maple Maintenance,232.43,2025-02-13
+232,Sterling Courier,126.14,2025-02-13
+233,Sterling Courier,105.51,2025-02-13
+234,Evergreen Landscaping,504.27,2025-02-13
+235,Northwind Office Supply,363.52,2025-02-14
+236,Summit Cleaning Services,635.59,2025-02-14
+237,Pioneer IT Support,1723.47,2025-02-14
+238,Keystone Insurance,2569.07,2025-02-14
+239,Keystone Insurance,2722.41,2025-02-14
+240,Orion Software Licenses,1333.74,2025-02-14
+241,Vertex Consulting,11156.62,2025-02-14
+242,Evergreen Landscaping,507.19,2025-02-14
+243,Pioneer IT Support,1351.88,2025-02-15
+244,Harbor Legal LLP,6093.26,2025-02-15
+245,Redwood Printing,386.89,2025-02-15
+246,Redwood Printing,276.68,2025-02-15
+247,Orion Software Licenses,1160.31,2025-02-15
+248,Cobalt Security,1919.27,2025-02-15
+249,Bluebird Catering,504.28,2025-02-16
+250,Lakeside Travel,813.61,2025-02-16
+251,Evergreen Landscaping,449.49,2025-02-16
+252,Fabrico Supplies,4924.91,2025-02-16
+253,Fabrico Supplies,4847.84,2025-02-16
+254,Northwind Office Supply,187.36,2025-02-17
+255,Redwood Printing,398.41,2025-02-17
+256,Vertex Consulting,12056.72,2025-02-17
+257,Fabrico Supplies,4918.67,2025-02-17
+258,Greenfield Utilities,833.98,2025-02-18
+259,Keystone Insurance,2451.76,2025-02-18
+260,Cobalt Security,1408.06,2025-02-18
+261,Northwind Office Supply,211.84,2025-02-19
+262,Bluebird Catering,467.82,2025-02-19
+263,Pioneer IT Support,1564.57,2025-02-19
+264,Redwood Printing,356.45,2025-02-19
+265,Orion Software Licenses,1019.74,2025-02-19
+266,Lakeside Travel,585.51,2025-02-19
+267,Vertex Consulting,9469.22,2025-02-19
+268,Summit Cleaning Services,1062.78,2025-02-20
+269,Bluebird Catering,395.39,2025-02-20
+270,Atlas Freight,3061.75,2025-02-20
+271,Sterling Courier,84.60,2025-02-20
+272,Evergreen Landscaping,430.45,2025-02-20
+273,Summit Cleaning Services,1191.22,2025-02-21
+274,Keystone Insurance,2598.14,2025-02-21
+275,Redwood Printing,333.76,2025-02-21
+276,Redwood Printing,506.46,2025-02-21
+277,Lakeside Travel,833.96,2025-02-21
+278,Fabrico Supplies,4936.30,2025-02-21
+279,Northwind Office Supply,158.51,2025-02-22
+280,Northwind Office Supply,152.52,2025-02-22
+281,Summit Cleaning Services,1096.61,2025-02-22
+282,Bluebird Catering,458.55,2025-02-22
+283,Atlas Freight,3166.29,2025-02-22
+284,Harbor Legal LLP,4890.01,2025-02-22
+285,Redwood Printing,378.70,2025-02-22
+286,Vertex Consulting,4057.20,2025-02-22
+287,Vertex Consulting,15034.65,2025-02-22
+288,Keystone Insurance,2279.20,2025-02-23
+289,Orion Software Licenses,1412.59,2025-02-23
+290,Cobalt Security,1796.01,2025-02-23
+291,Northwind Office Supply,226.14,2025-02-24
+292,Keystone Insurance,2528.13,2025-02-24
+293,Lakeside Travel,437.59,2025-02-24
+294,Lakeside Travel,1047.60,2025-02-24
+295,Cobalt Security,1909.69,2025-02-24
+296,Vertex Consulting,8400.90,2025-02-24
+297,Sterling Courier,80.17,2025-02-24
+298,Northwind Office Supply,168.97,2025-02-25
+299,Northwind Office Supply,235.81,2025-02-25
+300,Bluebird Catering,573.52,2025-02-25
+301,Bluebird Catering,298.00,2025-02-25
+302,Keystone Insurance,2525.63,2025-02-25
+303,Lakeside Travel,1060.83,2025-02-25
+304,Maple Maintenance,277.39,2025-02-25
+305,Sterling Courier,81.29,2025-02-25
+306,Keystone Insurance,2871.88,2025-02-26
+307,Sterling Courier,115.04,2025-02-26
+308,Cobalt Security,2000.00,2025-02-26
+309,Cobalt Security,2068.54,2025-02-27
+310,Maple Maintenance,279.22,2025-02-27
+311,Vertex Consulting,7137.46,2025-02-27
+312,Vertex Consulting,9910.54,2025-02-27
+313,Evergreen Landscaping,479.05,2025-02-27
+314,Fabrico Supplies,4932.93,2025-02-27
+315,Summit Cleaning Services,764.18,2025-02-28
+316,Bluebird Catering,352.98,2025-02-28
+317,Greenfield Utilities,916.25,2025-02-28
+318,Harbor Legal LLP,5553.76,2025-02-28
+319,Redwood Printing,308.23,2025-02-28
+320,Redwood Printing,227.62,2025-02-28
+321,Orion Software Licenses,1285.95,2025-02-28
+322,Fabrico Supplies,4877.11,2025-02-28
+323,Pioneer IT Support,1393.33,2025-03-01
+324,Harbor Legal LLP,12819.80,2025-03-01
+325,Maple Maintenance,335.18,2025-03-01
+326,Sterling Courier,69.55,2025-03-01
+327,Sterling Courier,126.37,2025-03-01
+328,Evergreen Landscaping,616.51,2025-03-01
+329,Pioneer IT Support,1564.83,2025-03-02
+330,Greenfield Utilities,698.84,2025-03-02
+331,Redwood Printing,206.01,2025-03-02
+332,Orion Software Licenses,1416.62,2025-03-02
+333,Lakeside Travel,284.04,2025-03-02
+334,Maple Maintenance,242.02,2025-03-02
+335,Evergreen Landscaping,451.98,2025-03-02
+336,Evergreen Landscaping,542.93,2025-03-02
+337,Northwind Office Supply,170.36,2025-03-03
+338,Summit Cleaning Services,1190.40,2025-03-03
+339,Bluebird Catering,508.56,2025-03-03
+340,Harbor Legal LLP,3953.39,2025-03-03
+341,Keystone Insurance,2363.39,2025-03-03
+342,Cobalt Security,1656.69,2025-03-03
+343,Sterling Courier,121.18,2025-03-03
+344,Evergreen Landscaping,524.26,2025-03-03
+345,Fabrico Supplies,4939.55,2025-03-03
+346,Bluebird Catering,307.33,2025-03-04
+347,Maple Maintenance,189.22,2025-03-04
+348,Fabrico Supplies,4845.23,2025-03-04
+349,Northwind Office Supply,161.87,2025-03-05
+350,Atlas Freight,3717.25,2025-03-05
+351,Atlas Freight,3861.34,2025-03-05
+352,Redwood Printing,134.08,2025-03-05
+353,Maple Maintenance,583.29,2025-03-05
+354,Summit Cleaning Services,994.10,2025-03-06
+355,Cobalt Security,2332.78,2025-03-06
+356,Evergreen Landscaping,419.12,2025-03-06
+357,Evergreen Landscaping,453.52,2025-03-06
+358,Keystone Insurance,2717.01,2025-03-07
+359,Orion Software Licenses,1273.86,2025-03-07
+360,Vertex Consulting,9894.26,2025-03-07
+361,Northwind Office Supply,134.23,2025-03-08
+362,Atlas Freight,3393.24,2025-03-08
+363,Keystone Insurance,2449.93,2025-03-08
+364,Redwood Printing,453.38,2025-03-08
+365,Orion Software Licenses,1151.23,2025-03-08
+366,Cobalt Security,1925.32,2025-03-08
+367,Maple Maintenance,311.50,2025-03-08
+368,Atlas Freight,2518.06,2025-03-09
+369,Harbor Legal LLP,10297.77,2025-03-09
+370,Lakeside Travel,496.67,2025-03-09
+371,Maple Maintenance,251.68,2025-03-09
+372,Maple Maintenance,265.54,2025-03-09
+373,Sterling Courier,82.98,2025-03-09
+374,Northwind Office Supply,139.40,2025-03-10
+375,Pioneer IT Support,1526.65,2025-03-10
+376,Harbor Legal LLP,12058.04,2025-03-10
+377,Orion Software Licenses,1497.20,2025-03-10
+378,Orion Software Licenses,1000.00,2025-03-10
+379,Fabrico Supplies,4885.78,2025-03-10
+380,Orion Software Licenses,1182.91,2025-03-11
+381,Sterling Courier,91.48,2025-03-11
+382,Redwood Printing,174.24,2025-03-12
+383,Lakeside Travel,983.70,2025-03-12
+384,Maple Maintenance,265.10,2025-03-12
+385,Maple Maintenance,469.81,2025-03-12
+386,Sterling Courier,60.64,2025-03-12
+387,Evergreen Landscaping,580.72,2025-03-12
+388,Evergreen Landscaping,505.82,2025-03-12
+389,Pioneer IT Support,1466.53,2025-03-13
+390,Greenfield Utilities,1107.74,2025-03-13
+391,Greenfield Utilities,630.60,2025-03-13
+392,Greenfield Utilities,1030.60,2025-03-13
+393,Harbor Legal LLP,5303.28,2025-03-13
+394,Keystone Insurance,2321.62,2025-03-13
+395,Lakeside Travel,1309.18,2025-03-13
+396,Evergreen Landscaping,448.60,2025-03-13
+397,Fabrico Supplies,4875.41,2025-03-13
+398,Summit Cleaning Services,840.05,2025-03-14
+399,Bluebird Catering,444.62,2025-03-14
+400,Keystone Insurance,1683.83,2025-03-14
+401,Maple Maintenance,335.06,2025-03-14
+402,Sterling Courier,81.92,2025-03-14
+403,Bluebird Catering,382.45,2025-03-15
+404,Atlas Freight,3222.35,2025-03-15
+405,Atlas Freight,3141.37,2025-03-15
+406,Pioneer IT Support,1528.42,2025-03-15
+407,Greenfield Utilities,887.25,2025-03-15
+408,Summit Cleaning Services,872.54,2025-03-16
+409,Atlas Freight,4462.05,2025-03-16
+410,Orion Software Licenses,1207.22,2025-03-16
+411,Cobalt Security,2053.80,2025-03-16
+412,Maple Maintenance,477.26,2025-03-16
+413,Evergreen Landscaping,502.51,2025-03-16
+414,Fabrico Supplies,4983.03,2025-03-16
+415,Northwind Office Supply,253.83,2025-03-17
+416,Bluebird Catering,568.72,2025-03-17
+417,Evergreen Landscaping,687.35,2025-03-17
+418,Fabrico Supplies,4869.21,2025-03-17
+419,Keystone Insurance,2123.38,2025-03-18
+420,Keystone Insurance,2238.46,2025-03-18
+421,Redwood Printing,520.98,2025-03-18
+422,Lakeside Travel,713.11,2025-03-18
+423,Maple Maintenance,170.34,2025-03-18
+424,Maple Maintenance,347.95,2025-03-18
+425,Sterling Courier,155.69,2025-03-18
+426,Fabrico Supplies,4914.07,2025-03-18
+427,Pioneer IT Support,1298.44,2025-03-19
+428,Cobalt Security,1986.32,2025-03-19
+429,Maple Maintenance,324.54,2025-03-19
+430,Summit Cleaning Services,939.38,2025-03-20
+431,Bluebird Catering,481.09,2025-03-20
+432,Orion Software Licenses,1371.84,2025-03-20
+433,Cobalt Security,1570.25,2025-03-20
+434,Maple Maintenance,219.76,2025-03-20
+435,Bluebird Catering,441.59,2025-03-21
+436,Bluebird Catering,642.11,2025-03-21
+437,Atlas Freight,3655.75,2025-03-22
+438,Maple Maintenance,246.40,2025-03-22
+439,Maple Maintenance,384.58,2025-03-22
+440,Sterling Courier,105.95,2025-03-22
+441,Sterling Courier,77.43,2025-03-22
+442,Vertex Consulting,9000.00,2025-03-22
+443,Northwind Office Supply,216.11,2025-03-23
+444,Atlas Freight,3257.97,2025-03-23
+445,Redwood Printing,409.58,2025-03-23
+446,Vertex Consulting,7365.86,2025-03-23
+447,Atlas Freight,3205.49,2025-03-24
+448,Lakeside Travel,232.95,2025-03-24
+449,Lakeside Travel,541.25,2025-03-24
+450,Fabrico Supplies,4856.51,2025-03-24
+451,Northwind Office Supply,228.65,2025-03-25
+452,Harbor Legal LLP,9419.12,2025-03-25
+453,Redwood Printing,284.97,2025-03-25
+454,Evergreen Landscaping,354.82,2025-03-25
+455,Summit Cleaning Services,1178.20,2025-03-26
+456,Bluebird Catering,504.61,2025-03-26
+457,Pioneer IT Support,1314.07,2025-03-26
+458,Greenfield Utilities,898.58,2025-03-26
+459,Harbor Legal LLP,2786.14,2025-03-26
+460,Orion Software Licenses,1157.21,2025-03-26
+461,Sterling Courier,72.44,2025-03-26
+462,Harbor Legal LLP,11393.62,2025-03-27
+463,Redwood Printing,130.87,2025-03-27
+464,Redwood Printing,214.09,2025-03-27
+465,Redwood Printing,467.19,2025-03-27
+466,Lakeside Travel,811.69,2025-03-27
+467,Evergreen Landscaping,448.59,2025-03-27
+468,Evergreen Landscaping,473.21,2025-03-27
+469,Northwind Office Supply,142.58,2025-03-28
+470,Bluebird Catering,494.12,2025-03-28
+471,Atlas Freight,3274.75,2025-03-28
+472,Redwood Printing,135.63,2025-03-28
+473,Evergreen Landscaping,560.94,2025-03-28
+474,Fabrico Supplies,4821.75,2025-03-28
+475,Northwind Office Supply,211.75,2025-03-29
+476,Atlas Freight,3449.63,2025-03-29
+477,Cobalt Security,1915.83,2025-03-29
+478,Vertex Consulting,12706.26,2025-03-29
+479,Vertex Consulting,6005.08,2025-03-29
+480,Summit Cleaning Services,997.68,2025-03-30
+481,Pioneer IT Support,1489.32,2025-03-30
+482,Keystone Insurance,1786.13,2025-03-30
+483,Cobalt Security,2397.62,2025-03-30
+484,Vertex Consulting,8435.64,2025-03-30
+485,Northwind Office Supply,201.72,2025-03-31
+486,Summit Cleaning Services,1154.76,2025-03-31
+487,Keystone Insurance,2500.66,2025-03-31
+488,Keystone Insurance,2862.54,2025-03-31
+489,Redwood Printing,253.02,2025-03-31
+490,Lakeside Travel,227.99,2025-03-31
+491,Evergreen Landscaping,580.37,2025-03-31
+492,Fabrico Supplies,4827.41,2025-03-31
+493,Pioneer IT Support,1662.94,2025-04-01
+494,Keystone Insurance,2262.72,2025-04-01
+495,Maple Maintenance,405.32,2025-04-01
+496,Evergreen Landscaping,527.99,2025-04-01
+497,Fabrico Supplies,4925.15,2025-04-01
+498,Greenfield Utilities,1049.38,2025-04-02
+499,Orion Software Licenses,865.83,2025-04-02
+500,Cobalt Security,2019.43,2025-04-02
+501,Evergreen Landscaping,589.62,2025-04-02
+502,Bluebird Catering,529.39,2025-04-03
+503,Atlas Freight,3328.77,2025-04-03
+504,Atlas Freight,2224.96,2025-04-03
+505,Lakeside Travel,429.14,2025-04-03
+506,Evergreen Landscaping,315.02,2025-04-03
+507,Lakeside Travel,1017.11,2025-04-04
+508,Lakeside Travel,343.28,2025-04-04
+509,Cobalt Security,1603.87,2025-04-04
+510,Vertex Consulting,7236.48,2025-04-04
+511,Greenfield Utilities,749.07,2025-04-05
+512,Redwood Printing,140.50,2025-04-05
+513,Orion Software Licenses,1333.47,2025-04-05
+514,Maple Maintenance,293.84,2025-04-05
+515,Evergreen Landscaping,523.20,2025-04-05
+516,Fabrico Supplies,4921.86,2025-04-05
+517,Atlas Freight,2844.90,2025-04-06
+518,Atlas Freight,2904.46,2025-04-06
+519,Greenfield Utilities,999.88,2025-04-06
+520,Harbor Legal LLP,4356.78,2025-04-06
+521,Harbor Legal LLP,4679.94,2025-04-06
+522,Keystone Insurance,2234.44,2025-04-06
+523,Redwood Printing,225.34,2025-04-06
+524,Lakeside Travel,759.88,2025-04-06
+525,Summit Cleaning Services,593.42,2025-04-07
+526,Pioneer IT Support,1485.68,2025-04-07
+527,Keystone Insurance,2460.70,2025-04-07
+528,Orion Software Licenses,925.35,2025-04-07
+529,Maple Maintenance,443.54,2025-04-07
+530,Northwind Office Supply,206.07,2025-04-08
+531,Atlas Freight,2270.67,2025-04-08
+532,Pioneer IT Support,1576.73,2025-04-08
+533,Sterling Courier,135.18,2025-04-08
+534,Summit Cleaning Services,890.51,2025-04-09
+535,Atlas Freight,2536.88,2025-04-09
+536,Pioneer IT Support,1718.27,2025-04-09
+537,Cobalt Security,1523.33,2025-04-09
+538,Orion Software Licenses,1295.23,2025-04-10
+539,Orion Software Licenses,915.60,2025-04-10
+540,Maple Maintenance,247.25,2025-04-10
+541,Sterling Courier,106.40,2025-04-10
+542,Lakeside Travel,920.44,2025-04-11
+543,Maple Maintenance,303.57,2025-04-11
+544,Evergreen Landscaping,851.83,2025-04-11
+545,Northwind Office Supply,198.05,2025-04-12
+546,Summit Cleaning Services,1068.80,2025-04-12
+547,Keystone Insurance,2553.45,2025-04-12
+548,Redwood Printing,160.53,2025-04-12
+549,Orion Software Licenses,1272.88,2025-04-12
+550,Maple Maintenance,419.76,2025-04-12
+551,Vertex Consulting,9600.52,2025-04-12
+552,Sterling Courier,101.97,2025-04-12
+553,Fabrico Supplies,4951.91,2025-04-12
+554,Bluebird Catering,360.57,2025-04-13
+555,Keystone Insurance,2422.14,2025-04-13
+556,Keystone Insurance,2297.17,2025-04-13
+557,Redwood Printing,350.85,2025-04-13
+558,Redwood Printing,239.24,2025-04-13
+559,Lakeside Travel,1385.05,2025-04-13
+560,Maple Maintenance,265.16,2025-04-13
+561,Vertex Consulting,9632.96,2025-04-13
+562,Evergreen Landscaping,592.72,2025-04-13
+563,Fabrico Supplies,4811.38,2025-04-13
+564,Lakeside Travel,566.93,2025-04-14
+565,Vertex Consulting,8227.65,2025-04-14
+566,Northwind Office Supply,211.07,2025-04-15
+567,Greenfield Utilities,878.44,2025-04-15
+568,Lakeside Travel,1382.41,2025-04-15
+569,Sterling Courier,76.75,2025-04-15
+570,Harbor Legal LLP,5541.05,2025-04-16
+571,Maple Maintenance,247.81,2025-04-16
+572,Evergreen Landscaping,521.22,2025-04-16
+573,Keystone Insurance,2168.59,2025-04-17
+574,Maple Maintenance,476.26,2025-04-17
+575,Maple Maintenance,337.64,2025-04-17
+576,Maple Maintenance,244.17,2025-04-17
+577,Sterling Courier,156.90,2025-04-17
+578,Northwind Office Supply,221.09,2025-04-18
+579,Atlas Freight,3631.36,2025-04-18
+580,Maple Maintenance,290.34,2025-04-18
+581,Sterling Courier,66.21,2025-04-18
+582,Northwind Office Supply,161.56,2025-04-19
+583,Northwind Office Supply,185.51,2025-04-19
+584,Bluebird Catering,350.50,2025-04-19
+585,Maple Maintenance,210.25,2025-04-19
+586,Northwind Office Supply,128.19,2025-04-20
+587,Northwind Office Supply,136.28,2025-04-20
+588,Atlas Freight,3021.16,2025-04-20
+589,Harbor Legal LLP,4543.56,2025-04-20
+590,Orion Software Licenses,1048.64,2025-04-20
+591,Orion Software Licenses,981.61,2025-04-20
+592,Sterling Courier,99.40,2025-04-20
+593,Bluebird Catering,587.83,2025-04-21
+594,Pioneer IT Support,1551.33,2025-04-21
+595,Sterling Courier,136.12,2025-04-21
+596,Pioneer IT Support,1960.17,2025-04-22
+597,Greenfield Utilities,749.85,2025-04-22
+598,Harbor Legal LLP,8198.97,2025-04-22
+599,Harbor Legal LLP,7025.45,2025-04-22
+600,Maple Maintenance,352.33,2025-04-22
+601,Sterling Courier,112.33,2025-04-22
+602,Fabrico Supplies,4977.75,2025-04-22
+603,Northwind Office Supply,189.08,2025-04-23
+604,Harbor Legal LLP,7515.16,2025-04-23
+605,Orion Software Licenses,1335.72,2025-04-23
+606,Sterling Courier,128.86,2025-04-23
+607,Greenfield Utilities,826.03,2025-04-24
+608,Redwood Printing,331.98,2025-04-24
+609,Redwood Printing,361.71,2025-04-24
+610,Redwood Printing,574.89,2025-04-24
+611,Lakeside Travel,599.63,2025-04-24
+612,Cobalt Security,1728.34,2025-04-24
+613,Sterling Courier,75.53,2025-04-24
+614,Evergreen Landscaping,613.76,2025-04-24
+615,Evergreen Landscaping,452.18,2025-04-24
+616,Evergreen Landscaping,452.18,2025-04-24
+617,Pioneer IT Support,1462.63,2025-04-25
+618,Keystone Insurance,2670.08,2025-04-25
+619,Orion Software Licenses,1156.20,2025-04-25
+620,Summit Cleaning Services,1082.69,2025-04-26
+621,Summit Cleaning Services,768.98,2025-04-26
+622,Greenfield Utilities,905.53,2025-04-26
+623,Orion Software Licenses,1417.45,2025-04-26
+624,Sterling Courier,52.89,2025-04-26
+625,Evergreen Landscaping,842.03,2025-04-26
+626,Fabrico Supplies,4876.39,2025-04-26
+627,Northwind Office Supply,125.67,2025-04-27
+628,Redwood Printing,567.20,2025-04-27
+629,Orion Software Licenses,1242.95,2025-04-27
+630,Maple Maintenance,371.25,2025-04-27
+631,Sterling Courier,81.27,2025-04-27
+632,Summit Cleaning Services,976.39,2025-04-28
+633,Lakeside Travel,1710.53,2025-04-28
+634,Fabrico Supplies,4916.28,2025-04-28
+635,Greenfield Utilities,1217.09,2025-04-29
+636,Keystone Insurance,2498.03,2025-04-29
+637,Lakeside Travel,776.96,2025-04-29
+638,Maple Maintenance,581.62,2025-04-29
+639,Bluebird Catering,449.31,2025-04-30
+640,Atlas Freight,4776.42,2025-04-30
+641,Pioneer IT Support,1670.61,2025-04-30
+642,Keystone Insurance,2452.54,2025-04-30
+643,Keystone Insurance,2395.68,2025-04-30
+644,Lakeside Travel,453.69,2025-04-30
+645,Lakeside Travel,330.56,2025-04-30
+646,Maple Maintenance,353.81,2025-04-30
+647,Northwind Office Supply,196.12,2025-05-01
+648,Orion Software Licenses,1073.02,2025-05-01
+649,Lakeside Travel,1850.69,2025-05-01
+650,Fabrico Supplies,4930.50,2025-05-01
+651,Fabrico Supplies,4940.07,2025-05-01
+652,Fabrico Supplies,4857.17,2025-05-01
+653,Bluebird Catering,312.62,2025-05-02
+654,Atlas Freight,2501.45,2025-05-02
+655,Keystone Insurance,2077.08,2025-05-02
+656,Keystone Insurance,2269.18,2025-05-02
+657,Orion Software Licenses,1383.35,2025-05-02
+658,Vertex Consulting,7736.68,2025-05-02
+659,Vertex Consulting,11433.92,2025-05-02
+660,Fabrico Supplies,4823.19,2025-05-02
+661,Northwind Office Supply,115.13,2025-05-03
+662,Atlas Freight,2888.23,2025-05-03
+663,Harbor Legal LLP,9304.50,2025-05-03
+664,Harbor Legal LLP,2769.26,2025-05-03
+665,Sterling Courier,76.66,2025-05-03
+666,Summit Cleaning Services,1061.24,2025-05-04
+667,Atlas Freight,3036.08,2025-05-04
+668,Redwood Printing,166.94,2025-05-04
+669,Redwood Printing,146.47,2025-05-04
+670,Sterling Courier,128.49,2025-05-04
+671,Summit Cleaning Services,1092.63,2025-05-05
+672,Greenfield Utilities,796.10,2025-05-05
+673,Greenfield Utilities,1063.81,2025-05-05
+674,Keystone Insurance,2620.64,2025-05-06
+675,Maple Maintenance,250.85,2025-05-06
+676,Evergreen Landscaping,534.73,2025-05-06
+677,Orion Software Licenses,7606.43,2025-05-06
+678,Northwind Office Supply,175.73,2025-05-07
+679,Northwind Office Supply,177.38,2025-05-07
+680,Pioneer IT Support,1556.88,2025-05-07
+681,Harbor Legal LLP,3683.12,2025-05-07
+682,Sterling Courier,61.37,2025-05-07
+683,Fabrico Supplies,4890.22,2025-05-07
+684,Northwind Office Supply,181.47,2025-05-08
+685,Summit Cleaning Services,972.32,2025-05-08
+686,Greenfield Utilities,817.23,2025-05-08
+687,Harbor Legal LLP,4048.80,2025-05-08
+688,Keystone Insurance,2323.24,2025-05-08
+689,Keystone Insurance,2707.81,2025-05-08
+690,Lakeside Travel,452.34,2025-05-08
+691,Cobalt Security,2023.79,2025-05-08
+692,Fabrico Supplies,4821.06,2025-05-08
+693,Bluebird Catering,351.32,2025-05-09
+694,Bluebird Catering,340.38,2025-05-09
+695,Cobalt Security,1644.64,2025-05-09
+696,Cobalt Security,1663.07,2025-05-09
+697,Redwood Printing,248.91,2025-05-10
+698,Bluebird Catering,298.69,2025-05-11
+699,Lakeside Travel,426.91,2025-05-11
+700,Fabrico Supplies,4883.50,2025-05-11
+701,Fabrico Supplies,4976.23,2025-05-11
+702,Greenfield Utilities,907.58,2025-05-12
+703,Lakeside Travel,784.25,2025-05-12
+704,Lakeside Travel,1475.79,2025-05-12
+705,Cobalt Security,2095.79,2025-05-12
+706,Maple Maintenance,268.57,2025-05-12
+707,Fabrico Supplies,4922.75,2025-05-12
+708,Summit Cleaning Services,856.24,2025-05-13
+709,Redwood Printing,440.08,2025-05-13
+710,Lakeside Travel,418.26,2025-05-13
+711,Maple Maintenance,213.47,2025-05-13
+712,Fabrico Supplies,4825.92,2025-05-13
+713,Northwind Office Supply,187.52,2025-05-14
+714,Lakeside Travel,761.23,2025-05-15
+715,Cobalt Security,1772.83,2025-05-15
+716,Cobalt Security,1875.30,2025-05-15
+717,Orion Software Licenses,1000.00,2025-05-15
+718,Summit Cleaning Services,1137.97,2025-05-16
+719,Bluebird Catering,439.97,2025-05-16
+720,Pioneer IT Support,1700.73,2025-05-16
+721,Pioneer IT Support,1602.36,2025-05-16
+722,Keystone Insurance,2288.86,2025-05-16
+723,Lakeside Travel,460.08,2025-05-16
+724,Fabrico Supplies,4840.68,2025-05-16
+725,Summit Cleaning Services,935.18,2025-05-17
+726,Summit Cleaning Services,782.39,2025-05-17
+727,Pioneer IT Support,1406.42,2025-05-17
+728,Maple Maintenance,316.01,2025-05-17
+729,Greenfield Utilities,678.37,2025-05-18
+730,Harbor Legal LLP,6294.86,2025-05-18
+731,Harbor Legal LLP,4558.93,2025-05-18
+732,Redwood Printing,207.80,2025-05-18
+733,Redwood Printing,355.83,2025-05-18
+734,Lakeside Travel,428.82,2025-05-18
+735,Cobalt Security,1996.44,2025-05-18
+736,Summit Cleaning Services,820.51,2025-05-19
+737,Greenfield Utilities,894.58,2025-05-19
+738,Greenfield Utilities,711.09,2025-05-19
+739,Northwind Office Supply,139.67,2025-05-20
+740,Northwind Office Supply,251.22,2025-05-20
+741,Summit Cleaning Services,1116.73,2025-05-20
+742,Bluebird Catering,414.48,2025-05-20
+743,Atlas Freight,2343.94,2025-05-20
+744,Pioneer IT Support,1347.02,2025-05-20
+745,Cobalt Security,1740.47,2025-05-20
+746,Vertex Consulting,13485.79,2025-05-20
+747,Sterling Courier,61.90,2025-05-20
+748,Evergreen Landscaping,458.13,2025-05-20
+749,Fabrico Supplies,4838.38,2025-05-20
+750,Northwind Office Supply,191.39,2025-05-21
+751,Bluebird Catering,402.46,2025-05-21
+752,Pioneer IT Support,1814.00,2025-05-21
+753,Greenfield Utilities,758.58,2025-05-21
+754,Harbor Legal LLP,2404.12,2025-05-21
+755,Redwood Printing,429.66,2025-05-21
+756,Fabrico Supplies,4840.68,2025-05-21
+757,Northwind Office Supply,132.90,2025-05-22
+758,Redwood Printing,281.00,2025-05-22
+759,Lakeside Travel,571.22,2025-05-22
+760,Lakeside Travel,1166.93,2025-05-22
+761,Sterling Courier,53.75,2025-05-22
+762,Northwind Office Supply,104.58,2025-05-23
+763,Summit Cleaning Services,929.53,2025-05-23
+764,Atlas Freight,2993.87,2025-05-23
+765,Pioneer IT Support,1389.76,2025-05-23
+766,Sterling Courier,126.85,2025-05-23
+767,Fabrico Supplies,4950.04,2025-05-23
+768,Bluebird Catering,1115.28,2025-05-24
+769,Greenfield Utilities,887.55,2025-05-24
+770,Keystone Insurance,2441.55,2025-05-24
+771,Lakeside Travel,294.06,2025-05-24
+772,Vertex Consulting,4433.71,2025-05-24
+773,Northwind Office Supply,203.58,2025-05-25
+774,Summit Cleaning Services,802.33,2025-05-25
+775,Bluebird Catering,459.02,2025-05-25
+776,Pioneer IT Support,1527.30,2025-05-25
+777,Greenfield Utilities,1038.45,2025-05-25
+778,Keystone Insurance,2090.11,2025-05-25
+779,Redwood Printing,288.44,2025-05-25
+780,Orion Software Licenses,1125.75,2025-05-25
+781,Evergreen Landscaping,473.17,2025-05-25
+782,Lakeside Travel,3713.61,2025-05-26
+783,Cobalt Security,2338.32,2025-05-26
+784,Sterling Courier,91.67,2025-05-26
+785,Sterling Courier,123.44,2025-05-26
+786,Orion Software Licenses,12718.59,2025-05-26
+787,Orion Software Licenses,907.31,2025-05-27
+788,Cobalt Security,1987.76,2025-05-27
+789,Maple Maintenance,226.47,2025-05-27
+790,Fabrico Supplies,4850.72,2025-05-27
+791,Atlas Freight,3414.13,2025-05-28
+792,Pioneer IT Support,1530.25,2025-05-28
+793,Pioneer IT Support,1638.60,2025-05-28
+794,Pioneer IT Support,1491.33,2025-05-28
+795,Bluebird Catering,366.34,2025-05-29
+796,Pioneer IT Support,1416.24,2025-05-29
+797,Pioneer IT Support,1159.73,2025-05-29
+798,Orion Software Licenses,1114.79,2025-05-29
+799,Orion Software Licenses,1173.73,2025-05-29
+800,Sterling Courier,63.71,2025-05-29
+801,Evergreen Landscaping,625.76,2025-05-29
+802,Summit Cleaning Services,920.67,2025-05-30
+803,Maple Maintenance,282.17,2025-05-30
+804,Sterling Courier,104.37,2025-05-30
+805,Summit Cleaning Services,937.20,2025-05-31
+806,Orion Software Licenses,1277.82,2025-05-31
+807,Sterling Courier,33.87,2025-05-31
+808,Sterling Courier,97.75,2025-05-31
+809,Bluebird Catering,381.84,2025-06-01
+810,Bluebird Catering,387.68,2025-06-01
+811,Greenfield Utilities,855.74,2025-06-01
+812,Greenfield Utilities,662.98,2025-06-01
+813,Harbor Legal LLP,6342.19,2025-06-01
+814,Summit Cleaning Services,1065.80,2025-06-02
+815,Pioneer IT Support,1523.32,2025-06-02
+816,Pioneer IT Support,1990.06,2025-06-02
+817,Harbor Legal LLP,3394.52,2025-06-02
+818,Harbor Legal LLP,13757.48,2025-06-02
+819,Orion Software Licenses,1038.89,2025-06-02
+820,Maple Maintenance,575.70,2025-06-02
+821,Fabrico Supplies,4859.64,2025-06-02
+822,Redwood Printing,277.54,2025-06-03
+823,Maple Maintenance,284.15,2025-06-03
+824,Atlas Freight,3342.84,2025-06-04
+825,Keystone Insurance,2352.66,2025-06-04
+826,Redwood Printing,250.81,2025-06-04
+827,Vertex Consulting,5972.83,2025-06-04
+828,Vertex Consulting,6814.84,2025-06-04
+829,Evergreen Landscaping,462.01,2025-06-04
+830,Atlas Freight,4051.54,2025-06-05
+831,Greenfield Utilities,702.06,2025-06-05
+832,Cobalt Security,1771.16,2025-06-05
+833,Cobalt Security,1899.17,2025-06-05
+834,Evergreen Landscaping,563.82,2025-06-05
+835,Summit Cleaning Services,752.97,2025-06-06
+836,Redwood Printing,160.25,2025-06-06
+837,Orion Software Licenses,1437.11,2025-06-06
+838,Maple Maintenance,236.43,2025-06-06
+839,Evergreen Landscaping,520.58,2025-06-06
+840,Fabrico Supplies,4812.45,2025-06-06
+841,Fabrico Supplies,4838.01,2025-06-06
+842,Bluebird Catering,464.79,2025-06-07
+843,Keystone Insurance,2869.65,2025-06-07
+844,Redwood Printing,176.35,2025-06-07
+845,Cobalt Security,1721.51,2025-06-07
+846,Northwind Office Supply,205.96,2025-06-08
+847,Bluebird Catering,755.44,2025-06-08
+848,Cobalt Security,2559.67,2025-06-08
+849,Fabrico Supplies,4846.66,2025-06-08
+850,Summit Cleaning Services,1034.78,2025-06-09
+851,Vertex Consulting,9077.58,2025-06-09
+852,Vertex Consulting,12373.15,2025-06-09
+853,Evergreen Landscaping,440.19,2025-06-09
+854,Keystone Insurance,17778.56,2025-06-09
+855,Northwind Office Supply,193.86,2025-06-10
+856,Northwind Office Supply,191.76,2025-06-10
+857,Bluebird Catering,498.77,2025-06-10
+858,Harbor Legal LLP,7234.92,2025-06-10
+859,Orion Software Licenses,1009.01,2025-06-10
+860,Maple Maintenance,448.30,2025-06-10
+861,Fabrico Supplies,4926.06,2025-06-10
+862,Fabrico Supplies,4946.91,2025-06-10
+863,Northwind Office Supply,271.06,2025-06-11
+864,Summit Cleaning Services,972.73,2025-06-11
+865,Greenfield Utilities,795.98,2025-06-11
+866,Keystone Insurance,2257.74,2025-06-11
+867,Lakeside Travel,705.42,2025-06-11
+868,Lakeside Travel,551.74,2025-06-11
+869,Lakeside Travel,794.91,2025-06-11
+870,Lakeside Travel,1078.87,2025-06-11
+871,Summit Cleaning Services,1102.80,2025-06-12
+872,Lakeside Travel,423.37,2025-06-12
+873,Maple Maintenance,223.61,2025-06-12
+874,Vertex Consulting,5381.46,2025-06-12
+875,Evergreen Landscaping,553.36,2025-06-12
+876,Pioneer IT Support,1411.52,2025-06-13
+877,Keystone Insurance,2277.55,2025-06-13
+878,Keystone Insurance,2344.62,2025-06-13
+879,Vertex Consulting,7070.99,2025-06-13
+880,Vertex Consulting,6974.85,2025-06-13
+881,Fabrico Supplies,4930.29,2025-06-13
+882,Summit Cleaning Services,937.69,2025-06-14
+883,Keystone Insurance,2256.62,2025-06-14
+884,Maple Maintenance,288.91,2025-06-14
+885,Summit Cleaning Services,1193.45,2025-06-15
+886,Harbor Legal LLP,9120.90,2025-06-15
+887,Orion Software Licenses,1203.94,2025-06-15
+888,Maple Maintenance,324.56,2025-06-15
+889,Maple Maintenance,245.33,2025-06-15
+890,Sterling Courier,127.93,2025-06-15
+891,Fabrico Supplies,4908.37,2025-06-15
+892,Greenfield Utilities,813.08,2025-06-16
+893,Redwood Printing,222.61,2025-06-16
+894,Cobalt Security,1756.63,2025-06-16
+895,Vertex Consulting,11960.19,2025-06-16
+896,Fabrico Supplies,4803.75,2025-06-16
+897,Keystone Insurance,2707.08,2025-06-17
+898,Vertex Consulting,11312.11,2025-06-17
+899,Fabrico Supplies,4912.67,2025-06-17
+900,Summit Cleaning Services,1292.32,2025-06-18
+901,Atlas Freight,2881.57,2025-06-18
+902,Greenfield Utilities,854.55,2025-06-19
+903,Greenfield Utilities,788.64,2025-06-19
+904,Redwood Printing,298.55,2025-06-19
+905,Orion Software Licenses,1343.83,2025-06-19
+906,Lakeside Travel,829.77,2025-06-19
+907,Vertex Consulting,14371.89,2025-06-19
+908,Bluebird Catering,442.01,2025-06-20
+909,Greenfield Utilities,807.71,2025-06-20
+910,Maple Maintenance,371.48,2025-06-20
+911,Sterling Courier,119.69,2025-06-20
+912,Fabrico Supplies,4976.03,2025-06-20
+913,Pioneer IT Support,1523.69,2025-06-21
+914,Maple Maintenance,224.33,2025-06-21
+915,Maple Maintenance,227.52,2025-06-21
+916,Sterling Courier,132.70,2025-06-21
+917,Sterling Courier,111.61,2025-06-21
+918,Sterling Courier,136.01,2025-06-21
+919,Evergreen Landscaping,502.32,2025-06-21
+920,Northwind Office Supply,165.97,2025-06-22
+921,Summit Cleaning Services,933.98,2025-06-22
+922,Summit Cleaning Services,1002.88,2025-06-22
+923,Pioneer IT Support,1609.25,2025-06-22
+924,Sterling Courier,100.54,2025-06-22
+925,Fabrico Supplies,4818.00,2025-06-22
+926,Bluebird Catering,590.82,2025-06-23
+927,Bluebird Catering,257.01,2025-06-23
+928,Pioneer IT Support,1348.48,2025-06-23
+929,Lakeside Travel,297.19,2025-06-23
+930,Vertex Consulting,4973.75,2025-06-23
+931,Northwind Office Supply,286.56,2025-06-24
+932,Orion Software Licenses,953.80,2025-06-24
+933,Lakeside Travel,715.38,2025-06-24
+934,Vertex Consulting,13073.18,2025-06-24
+935,Sterling Courier,60.41,2025-06-24
+936,Greenfield Utilities,869.88,2025-06-25
+937,Greenfield Utilities,869.17,2025-06-25
+938,Orion Software Licenses,1316.88,2025-06-25
+939,Vertex Consulting,11403.22,2025-06-25
+940,Sterling Courier,92.59,2025-06-25
+941,Evergreen Landscaping,631.10,2025-06-25
+942,Bluebird Catering,306.42,2025-06-26
+943,Bluebird Catering,311.09,2025-06-26
+944,Pioneer IT Support,1307.96,2025-06-26
+945,Greenfield Utilities,794.24,2025-06-26
+946,Greenfield Utilities,823.91,2025-06-26
+947,Redwood Printing,294.82,2025-06-26
+948,Orion Software Licenses,899.21,2025-06-26
+949,Lakeside Travel,412.17,2025-06-26
+950,Lakeside Travel,457.78,2025-06-26
+951,Sterling Courier,63.33,2025-06-26
+952,Fabrico Supplies,4881.15,2025-06-27
+953,Northwind Office Supply,152.25,2025-06-28
+954,Bluebird Catering,443.50,2025-06-28
+955,Pioneer IT Support,1595.61,2025-06-28
+956,Pioneer IT Support,1639.51,2025-06-28
+957,Redwood Printing,239.09,2025-06-28
+958,Cobalt Security,1688.06,2025-06-28
+959,Lakeside Travel,498.43,2025-06-29
+960,Evergreen Landscaping,504.96,2025-06-29
+961,Northwind Office Supply,191.53,2025-06-30
+962,Bluebird Catering,505.01,2025-06-30
+963,Atlas Freight,3090.52,2025-06-30
+964,Greenfield Utilities,894.72,2025-06-30
+965,Evergreen Landscaping,442.14,2025-06-30
+966,Greenfield Utilities,757.58,2025-07-01
+967,Lakeside Travel,1392.82,2025-07-01
+968,Maple Maintenance,332.32,2025-07-01
+969,Vertex Consulting,9239.25,2025-07-01
+970,Evergreen Landscaping,571.61,2025-07-02
+971,Evergreen Landscaping,467.56,2025-07-02
+972,Northwind Office Supply,136.70,2025-07-03
+973,Bluebird Catering,1179.77,2025-07-03
+974,Greenfield Utilities,720.74,2025-07-03
+975,Redwood Printing,182.74,2025-07-03
+976,Lakeside Travel,1242.96,2025-07-03
+977,Lakeside Travel,984.81,2025-07-03
+978,Sterling Courier,92.47,2025-07-03
+979,Summit Cleaning Services,1072.87,2025-07-04
+980,Atlas Freight,3403.58,2025-07-04
+981,Greenfield Utilities,654.84,2025-07-04
+982,Greenfield Utilities,759.84,2025-07-04
+983,Keystone Insurance,2571.15,2025-07-04
+984,Lakeside Travel,956.00,2025-07-04
+985,Lakeside Travel,893.27,2025-07-04
+986,Lakeside Travel,874.14,2025-07-04
+987,Cobalt Security,1811.11,2025-07-04
+988,Northwind Office Supply,167.21,2025-07-05
+989,Bluebird Catering,404.64,2025-07-05
+990,Bluebird Catering,393.11,2025-07-05
+991,Fabrico Supplies,4982.11,2025-07-05
+992,Northwind Office Supply,163.84,2025-07-06
+993,Northwind Office Supply,174.43,2025-07-06
+994,Atlas Freight,2140.23,2025-07-06
+995,Orion Software Licenses,1314.03,2025-07-06
+996,Lakeside Travel,640.75,2025-07-06
+997,Bluebird Catering,278.45,2025-07-07
+998,Pioneer IT Support,1829.06,2025-07-07
+999,Lakeside Travel,596.81,2025-07-07
+1000,Cobalt Security,1777.04,2025-07-07
+1001,Sterling Courier,79.22,2025-07-07
+1002,Pioneer IT Support,10153.78,2025-07-07
+1003,Summit Cleaning Services,938.58,2025-07-08
+1004,Bluebird Catering,365.75,2025-07-08
+1005,Harbor Legal LLP,6281.05,2025-07-08
+1006,Fabrico Supplies,4868.97,2025-07-08
+1007,Fabrico Supplies,4816.04,2025-07-08
+1008,Fabrico Supplies,4816.92,2025-07-08
+1009,Summit Cleaning Services,886.85,2025-07-09
+1010,Bluebird Catering,394.51,2025-07-09
+1011,Sterling Courier,136.28,2025-07-09
+1012,Sterling Courier,131.33,2025-07-09
+1013,Bluebird Catering,354.55,2025-07-10
+1014,Keystone Insurance,2300.01,2025-07-10
+1015,Redwood Printing,160.52,2025-07-10
+1016,Northwind Office Supply,180.74,2025-07-11
+1017,Redwood Printing,517.05,2025-07-11
+1018,Orion Software Licenses,931.62,2025-07-11
+1019,Orion Software Licenses,1588.50,2025-07-11
+1020,Fabrico Supplies,4893.17,2025-07-11
+1021,Summit Cleaning Services,817.70,2025-07-12
+1022,Bluebird Catering,268.48,2025-07-12
+1023,Greenfield Utilities,776.49,2025-07-12
+1024,Lakeside Travel,760.57,2025-07-12
+1025,Cobalt Security,1613.07,2025-07-12
+1026,Maple Maintenance,441.26,2025-07-12
+1027,Maple Maintenance,422.49,2025-07-12
+1028,Sterling Courier,55.45,2025-07-12
+1029,Evergreen Landscaping,415.78,2025-07-12
+1030,Northwind Office Supply,222.61,2025-07-13
+1031,Pioneer IT Support,1245.96,2025-07-13
+1032,Greenfield Utilities,648.17,2025-07-13
+1033,Keystone Insurance,2733.57,2025-07-13
+1034,Lakeside Travel,705.77,2025-07-13
+1035,Fabrico Supplies,4987.30,2025-07-13
+1036,Fabrico Supplies,4834.56,2025-07-13
+1037,Summit Cleaning Services,788.28,2025-07-14
+1038,Pioneer IT Support,1835.80,2025-07-14
+1039,Greenfield Utilities,664.56,2025-07-14
+1040,Greenfield Utilities,801.15,2025-07-14
+1041,Vertex Consulting,17843.70,2025-07-14
+1042,Bluebird Catering,489.25,2025-07-15
+1043,Atlas Freight,3141.95,2025-07-15
+1044,Harbor Legal LLP,5534.88,2025-07-15
+1045,Orion Software Licenses,1019.63,2025-07-15
+1046,Lakeside Travel,625.50,2025-07-15
+1047,Cobalt Security,2099.95,2025-07-15
+1048,Vertex Consulting,7561.71,2025-07-15
+1049,Northwind Office Supply,201.98,2025-07-16
+1050,Bluebird Catering,406.84,2025-07-16
+1051,Harbor Legal LLP,6129.22,2025-07-16
+1052,Harbor Legal LLP,8969.82,2025-07-16
+1053,Orion Software Licenses,1463.62,2025-07-16
+1054,Lakeside Travel,468.60,2025-07-16
+1055,Vertex Consulting,8660.92,2025-07-16
+1056,Sterling Courier,118.57,2025-07-16
+1057,Sterling Courier,88.24,2025-07-16
+1058,Summit Cleaning Services,1257.01,2025-07-17
+1059,Evergreen Landscaping,622.64,2025-07-17
+1060,Evergreen Landscaping,395.50,2025-07-17
+1061,Redwood Printing,213.06,2025-07-18
+1062,Redwood Printing,195.73,2025-07-18
+1063,Fabrico Supplies,4962.95,2025-07-18
+1064,Sterling Courier,61.61,2025-07-19
+1065,Harbor Legal LLP,6000.00,2025-07-19
+1066,Vertex Consulting,8241.65,2025-07-20
+1067,Sterling Courier,63.63,2025-07-20
+1068,Fabrico Supplies,4801.49,2025-07-21
+1069,Atlas Freight,4118.88,2025-07-22
+1070,Pioneer IT Support,1884.74,2025-07-22
+1071,Lakeside Travel,962.38,2025-07-22
+1072,Evergreen Landscaping,659.86,2025-07-22
+1073,Summit Cleaning Services,809.13,2025-07-23
+1074,Bluebird Catering,822.49,2025-07-23
+1075,Atlas Freight,2919.60,2025-07-23
+1076,Greenfield Utilities,956.44,2025-07-23
+1077,Greenfield Utilities,692.89,2025-07-23
+1078,Greenfield Utilities,681.71,2025-07-23
+1079,Keystone Insurance,2387.73,2025-07-23
+1080,Redwood Printing,519.45,2025-07-23
+1081,Northwind Office Supply,239.04,2025-07-24
+1082,Northwind Office Supply,126.90,2025-07-24
+1083,Atlas Freight,3840.34,2025-07-24
+1084,Cobalt Security,2008.64,2025-07-24
+1085,Maple Maintenance,322.40,2025-07-24
+1086,Maple Maintenance,322.40,2025-07-24
+1087,Harbor Legal LLP,8188.95,2025-07-25
+1088,Lakeside Travel,865.39,2025-07-25
+1089,Cobalt Security,1677.91,2025-07-25
+1090,Evergreen Landscaping,555.22,2025-07-25
+1091,Fabrico Supplies,4838.01,2025-07-25
+1092,Fabrico Supplies,4825.86,2025-07-25
+1093,Summit Cleaning Services,883.94,2025-07-26
+1094,Harbor Legal LLP,13328.59,2025-07-26
+1095,Redwood Printing,230.83,2025-07-26
+1096,Orion Software Licenses,982.42,2025-07-26
+1097,Orion Software Licenses,990.53,2025-07-26
+1098,Evergreen Landscaping,464.61,2025-07-26
+1099,Lakeside Travel,529.11,2025-07-27
+1100,Vertex Consulting,10760.96,2025-07-27
+1101,Northwind Office Supply,156.08,2025-07-28
+1102,Keystone Insurance,2154.66,2025-07-28
+1103,Redwood Printing,198.17,2025-07-28
+1104,Evergreen Landscaping,509.07,2025-07-28
+1105,Fabrico Supplies,4964.76,2025-07-28
+1106,Summit Cleaning Services,965.19,2025-07-29
+1107,Bluebird Catering,568.04,2025-07-29
+1108,Redwood Printing,431.09,2025-07-29
+1109,Orion Software Licenses,1186.94,2025-07-29
+1110,Cobalt Security,1647.58,2025-07-29
+1111,Maple Maintenance,238.81,2025-07-29
+1112,Maple Maintenance,343.21,2025-07-29
+1113,Evergreen Landscaping,600.41,2025-07-29
+1114,Northwind Office Supply,200.05,2025-07-30
+1115,Northwind Office Supply,209.53,2025-07-30
+1116,Summit Cleaning Services,770.71,2025-07-30
+1117,Harbor Legal LLP,6788.10,2025-07-30
+1118,Keystone Insurance,2256.01,2025-07-30
+1119,Redwood Printing,254.17,2025-07-30
+1120,Lakeside Travel,971.95,2025-07-30
+1121,Orion Software Licenses,14342.01,2025-07-30
+1122,Bluebird Catering,304.49,2025-07-31
+1123,Maple Maintenance,482.43,2025-07-31
+1124,Vertex Consulting,9051.02,2025-07-31
+1125,Fabrico Supplies,4920.45,2025-07-31
+1126,Fabrico Supplies,4889.51,2025-07-31
+1127,Northwind Office Supply,148.94,2025-08-01
+1128,Northwind Office Supply,165.06,2025-08-01
+1129,Summit Cleaning Services,722.18,2025-08-01
+1130,Bluebird Catering,360.89,2025-08-01
+1131,Orion Software Licenses,1064.02,2025-08-01
+1132,Cobalt Security,2318.29,2025-08-01
+1133,Vertex Consulting,7081.51,2025-08-01
+1134,Sterling Courier,69.71,2025-08-01
+1135,Pioneer IT Support,1380.42,2025-08-02
+1136,Greenfield Utilities,887.88,2025-08-02
+1137,Greenfield Utilities,1045.18,2025-08-02
+1138,Maple Maintenance,188.15,2025-08-02
+1139,Vertex Consulting,11599.53,2025-08-02
+1140,Northwind Office Supply,156.24,2025-08-03
+1141,Redwood Printing,362.90,2025-08-03
+1142,Lakeside Travel,381.36,2025-08-03
+1143,Northwind Office Supply,162.80,2025-08-04
+1144,Fabrico Supplies,4897.80,2025-08-04
+1145,Northwind Office Supply,205.42,2025-08-05
+1146,Pioneer IT Support,1408.91,2025-08-05
+1147,Lakeside Travel,305.48,2025-08-05
+1148,Fabrico Supplies,4988.35,2025-08-05
+1149,Fabrico Supplies,4860.13,2025-08-05
+1150,Bluebird Catering,285.31,2025-08-06
+1151,Atlas Freight,2932.64,2025-08-06
+1152,Pioneer IT Support,1459.88,2025-08-06
+1153,Lakeside Travel,1355.66,2025-08-06
+1154,Vertex Consulting,9884.91,2025-08-06
+1155,Sterling Courier,121.05,2025-08-06
+1156,Evergreen Landscaping,634.41,2025-08-06
+1157,Greenfield Utilities,1095.66,2025-08-07
+1158,Redwood Printing,193.24,2025-08-07
+1159,Lakeside Travel,581.26,2025-08-07
+1160,Maple Maintenance,275.99,2025-08-07
+1161,Sterling Courier,128.32,2025-08-07
+1162,Sterling Courier,45.53,2025-08-07
+1163,Summit Cleaning Services,836.92,2025-08-08
+1164,Bluebird Catering,576.85,2025-08-08
+1165,Harbor Legal LLP,8325.47,2025-08-08
+1166,Harbor Legal LLP,10793.20,2025-08-08
+1167,Redwood Printing,165.94,2025-08-08
+1168,Evergreen Landscaping,555.71,2025-08-08
+1169,Orion Software Licenses,9940.13,2025-08-08
+1170,Fabrico Supplies,4876.20,2025-08-08
+1171,Northwind Office Supply,204.29,2025-08-09
+1172,Vertex Consulting,5386.76,2025-08-09
+1173,Orion Software Licenses,1374.89,2025-08-10
+1174,Maple Maintenance,325.78,2025-08-10
+1175,Fabrico Supplies,4952.78,2025-08-10
+1176,Greenfield Utilities,636.77,2025-08-11
+1177,Greenfield Utilities,778.23,2025-08-11
+1178,Sterling Courier,93.56,2025-08-11
+1179,Greenfield Utilities,636.77,2025-08-11
+1180,Fabrico Supplies,4962.03,2025-08-11
+1181,Fabrico Supplies,4945.45,2025-08-11
+1182,Atlas Freight,3087.68,2025-08-12
+1183,Fabrico Supplies,4856.91,2025-08-12
+1184,Summit Cleaning Services,1131.82,2025-08-13
+1185,Atlas Freight,3633.59,2025-08-13
+1186,Keystone Insurance,2497.26,2025-08-13
+1187,Redwood Printing,302.22,2025-08-13
+1188,Redwood Printing,252.93,2025-08-13
+1189,Cobalt Security,1742.60,2025-08-13
+1190,Cobalt Security,2459.69,2025-08-13
+1191,Cobalt Security,2228.24,2025-08-13
+1192,Northwind Office Supply,178.44,2025-08-14
+1193,Summit Cleaning Services,905.43,2025-08-14
+1194,Greenfield Utilities,595.94,2025-08-14
+1195,Northwind Office Supply,194.93,2025-08-15
+1196,Summit Cleaning Services,1065.24,2025-08-15
+1197,Cobalt Security,1444.08,2025-08-15
+1198,Maple Maintenance,228.42,2025-08-15
+1199,Sterling Courier,63.28,2025-08-15
+1200,Evergreen Landscaping,819.00,2025-08-15
+1201,Bluebird Catering,286.63,2025-08-16
+1202,Atlas Freight,3113.78,2025-08-16
+1203,Atlas Freight,2720.33,2025-08-16
+1204,Lakeside Travel,771.81,2025-08-16
+1205,Sterling Courier,71.17,2025-08-16
+1206,Evergreen Landscaping,863.98,2025-08-16
+1207,Northwind Office Supply,128.46,2025-08-17
+1208,Atlas Freight,2942.70,2025-08-17
+1209,Keystone Insurance,2962.41,2025-08-17
+1210,Maple Maintenance,210.02,2025-08-17
+1211,Vertex Consulting,10911.14,2025-08-17
+1212,Vertex Consulting,6656.70,2025-08-17
+1213,Northwind Office Supply,157.57,2025-08-18
+1214,Pioneer IT Support,1411.81,2025-08-19
+1215,Greenfield Utilities,944.48,2025-08-19
+1216,Orion Software Licenses,1262.18,2025-08-19
+1217,Orion Software Licenses,1434.56,2025-08-19
+1218,Lakeside Travel,602.85,2025-08-19
+1219,Lakeside Travel,1042.85,2025-08-19
+1220,Sterling Courier,110.10,2025-08-19
+1221,Keystone Insurance,2096.79,2025-08-20
+1222,Redwood Printing,226.96,2025-08-20
+1223,Maple Maintenance,444.06,2025-08-20
+1224,Northwind Office Supply,134.05,2025-08-21
+1225,Northwind Office Supply,94.95,2025-08-21
+1226,Summit Cleaning Services,866.71,2025-08-21
+1227,Lakeside Travel,882.95,2025-08-21
+1228,Sterling Courier,103.88,2025-08-21
+1229,Sterling Courier,90.32,2025-08-21
+1230,Evergreen Landscaping,542.74,2025-08-21
+1231,Lakeside Travel,882.95,2025-08-21
+1232,Fabrico Supplies,4940.18,2025-08-21
+1233,Fabrico Supplies,4882.68,2025-08-21
+1234,Pioneer IT Support,1470.75,2025-08-22
+1235,Harbor Legal LLP,6517.02,2025-08-22
+1236,Redwood Printing,353.82,2025-08-22
+1237,Redwood Printing,567.74,2025-08-22
+1238,Cobalt Security,1893.16,2025-08-22
+1239,Bluebird Catering,623.24,2025-08-23
+1240,Atlas Freight,2800.17,2025-08-23
+1241,Atlas Freight,2821.16,2025-08-23
+1242,Pioneer IT Support,1649.46,2025-08-23
+1243,Greenfield Utilities,675.79,2025-08-23
+1244,Harbor Legal LLP,10421.60,2025-08-23
+1245,Redwood Printing,220.49,2025-08-23
+1246,Lakeside Travel,1829.44,2025-08-23
+1247,Maple Maintenance,307.24,2025-08-23
+1248,Northwind Office Supply,219.37,2025-08-24
+1249,Orion Software Licenses,1293.56,2025-08-24
+1250,Sterling Courier,105.39,2025-08-24
+1251,Evergreen Landscaping,602.29,2025-08-24
+1252,Northwind Office Supply,183.52,2025-08-25
+1253,Northwind Office Supply,149.00,2025-08-25
+1254,Bluebird Catering,473.59,2025-08-25
+1255,Keystone Insurance,2549.40,2025-08-25
+1256,Sterling Courier,70.18,2025-08-25
+1257,Fabrico Supplies,4972.30,2025-08-25
+1258,Summit Cleaning Services,856.52,2025-08-26
+1259,Greenfield Utilities,631.99,2025-08-26
+1260,Lakeside Travel,872.92,2025-08-26
+1261,Bluebird Catering,394.57,2025-08-27
+1262,Redwood Printing,247.19,2025-08-27
+1263,Sterling Courier,83.67,2025-08-27
+1264,Evergreen Landscaping,812.51,2025-08-27
+1265,Northwind Office Supply,159.28,2025-08-28
+1266,Summit Cleaning Services,1152.53,2025-08-28
+1267,Sterling Courier,108.72,2025-08-28
+1268,Fabrico Supplies,4982.80,2025-08-28
+1269,Summit Cleaning Services,840.67,2025-08-29
+1270,Summit Cleaning Services,1189.92,2025-08-29
+1271,Bluebird Catering,354.73,2025-08-29
+1272,Atlas Freight,3254.54,2025-08-29
+1273,Greenfield Utilities,739.56,2025-08-29
+1274,Redwood Printing,292.19,2025-08-29
+1275,Lakeside Travel,1168.82,2025-08-29
+1276,Vertex Consulting,12098.20,2025-08-29
+1277,Sterling Courier,90.89,2025-08-29
+1278,Atlas Freight,2687.98,2025-08-30
+1279,Pioneer IT Support,1282.03,2025-08-30
+1280,Pioneer IT Support,1374.62,2025-08-30
+1281,Redwood Printing,300.65,2025-08-30
+1282,Lakeside Travel,324.36,2025-08-30
+1283,Northwind Office Supply,187.94,2025-08-31
+1284,Redwood Printing,101.89,2025-08-31
+1285,Cobalt Security,2457.32,2025-08-31
+1286,Maple Maintenance,504.38,2025-08-31
+1287,Sterling Courier,75.16,2025-08-31
+1288,Northwind Office Supply,205.15,2025-09-01
+1289,Bluebird Catering,442.77,2025-09-01
+1290,Pioneer IT Support,1740.91,2025-09-01
+1291,Redwood Printing,298.33,2025-09-01
+1292,Redwood Printing,370.25,2025-09-01
+1293,Cobalt Security,2103.17,2025-09-01
+1294,Vertex Consulting,8584.50,2025-09-01
+1295,Sterling Courier,61.82,2025-09-01
+1296,Sterling Courier,75.94,2025-09-01
+1297,Cobalt Security,2000.00,2025-09-01
+1298,Fabrico Supplies,4952.23,2025-09-01
+1299,Keystone Insurance,2443.09,2025-09-02
+1300,Redwood Printing,201.50,2025-09-02
+1301,Sterling Courier,81.62,2025-09-02
+1302,Bluebird Catering,453.23,2025-09-03
+1303,Atlas Freight,2498.24,2025-09-03
+1304,Keystone Insurance,2303.92,2025-09-03
+1305,Keystone Insurance,2783.42,2025-09-03
+1306,Lakeside Travel,955.55,2025-09-03
+1307,Evergreen Landscaping,504.20,2025-09-03
+1308,Bluebird Catering,205.78,2025-09-04
+1309,Lakeside Travel,642.28,2025-09-04
+1310,Lakeside Travel,663.80,2025-09-04
+1311,Maple Maintenance,512.99,2025-09-04
+1312,Summit Cleaning Services,856.68,2025-09-05
+1313,Summit Cleaning Services,1039.91,2025-09-05
+1314,Atlas Freight,2444.17,2025-09-05
+1315,Greenfield Utilities,766.55,2025-09-05
+1316,Lakeside Travel,438.25,2025-09-05
+1317,Lakeside Travel,321.80,2025-09-05
+1318,Lakeside Travel,586.86,2025-09-05
+1319,Vertex Consulting,6719.13,2025-09-05
+1320,Evergreen Landscaping,456.75,2025-09-05
+1321,Keystone Insurance,2275.97,2025-09-06
+1322,Evergreen Landscaping,545.94,2025-09-06
+1323,Evergreen Landscaping,576.48,2025-09-06
+1324,Fabrico Supplies,4983.12,2025-09-06
+1325,Summit Cleaning Services,1269.45,2025-09-07
+1326,Orion Software Licenses,1209.03,2025-09-07
+1327,Lakeside Travel,677.83,2025-09-07
+1328,Lakeside Travel,421.22,2025-09-07
+1329,Vertex Consulting,9621.19,2025-09-07
+1330,Northwind Office Supply,281.60,2025-09-08
+1331,Summit Cleaning Services,765.26,2025-09-08
+1332,Bluebird Catering,746.26,2025-09-08
+1333,Pioneer IT Support,1504.61,2025-09-08
+1334,Pioneer IT Support,1710.15,2025-09-08
+1335,Greenfield Utilities,541.39,2025-09-08
+1336,Greenfield Utilities,543.10,2025-09-08
+1337,Harbor Legal LLP,10069.00,2025-09-08
+1338,Redwood Printing,436.14,2025-09-08
+1339,Cobalt Security,1908.25,2025-09-08
+1340,Fabrico Supplies,4908.78,2025-09-08
+1341,Summit Cleaning Services,1091.14,2025-09-09
+1342,Redwood Printing,215.48,2025-09-09
+1343,Orion Software Licenses,1310.37,2025-09-09
+1344,Cobalt Security,1836.25,2025-09-09
+1345,Sterling Courier,102.84,2025-09-09
+1346,Evergreen Landscaping,726.42,2025-09-09
+1347,Evergreen Landscaping,387.09,2025-09-09
+1348,Fabrico Supplies,4956.41,2025-09-09
+1349,Atlas Freight,3648.96,2025-09-10
+1350,Keystone Insurance,2237.96,2025-09-10
+1351,Harbor Legal LLP,10888.12,2025-09-11
+1352,Fabrico Supplies,4957.18,2025-09-11
+1353,Pioneer IT Support,1417.61,2025-09-12
+1354,Greenfield Utilities,711.17,2025-09-12
+1355,Keystone Insurance,2302.18,2025-09-12
+1356,Keystone Insurance,2149.55,2025-09-12
+1357,Redwood Printing,224.64,2025-09-12
+1358,Maple Maintenance,307.53,2025-09-12
+1359,Evergreen Landscaping,443.25,2025-09-12
+1360,Fabrico Supplies,4839.12,2025-09-12
+1361,Harbor Legal LLP,6178.59,2025-09-13
+1362,Cobalt Security,1691.79,2025-09-13
+1363,Bluebird Catering,279.79,2025-09-14
+1364,Pioneer IT Support,1322.15,2025-09-14
+1365,Pioneer IT Support,1466.62,2025-09-14
+1366,Harbor Legal LLP,6266.61,2025-09-14
+1367,Maple Maintenance,317.31,2025-09-14
+1368,Maple Maintenance,273.72,2025-09-14
+1369,Sterling Courier,84.30,2025-09-14
+1370,Northwind Office Supply,114.00,2025-09-15
+1371,Greenfield Utilities,792.16,2025-09-15
+1372,Lakeside Travel,612.12,2025-09-15
+1373,Sterling Courier,38.42,2025-09-15
+1374,Northwind Office Supply,310.96,2025-09-16
+1375,Northwind Office Supply,213.80,2025-09-16
+1376,Bluebird Catering,316.78,2025-09-16
+1377,Redwood Printing,107.98,2025-09-16
+1378,Orion Software Licenses,1168.38,2025-09-16
+1379,Orion Software Licenses,1533.61,2025-09-16
+1380,Fabrico Supplies,4956.51,2025-09-16
+1381,Atlas Freight,2298.99,2025-09-17
+1382,Atlas Freight,2340.06,2025-09-17
+1383,Greenfield Utilities,771.70,2025-09-17
+1384,Orion Software Licenses,1129.80,2025-09-17
+1385,Summit Cleaning Services,948.60,2025-09-18
+1386,Atlas Freight,4023.54,2025-09-18
+1387,Orion Software Licenses,1420.40,2025-09-18
+1388,Redwood Printing,150.09,2025-09-19
+1389,Lakeside Travel,1267.50,2025-09-19
+1390,Maple Maintenance,222.17,2025-09-19
+1391,Greenfield Utilities,743.36,2025-09-20
+1392,Orion Software Licenses,949.40,2025-09-20
+1393,Vertex Consulting,11526.40,2025-09-20
+1394,Northwind Office Supply,133.33,2025-09-21
+1395,Pioneer IT Support,1390.29,2025-09-21
+1396,Pioneer IT Support,1466.64,2025-09-21
+1397,Harbor Legal LLP,4632.70,2025-09-21
+1398,Lakeside Travel,594.56,2025-09-21
+1399,Fabrico Supplies,4847.74,2025-09-21
+1400,Summit Cleaning Services,1184.00,2025-09-22
+1401,Harbor Legal LLP,6179.59,2025-09-22
+1402,Redwood Printing,349.34,2025-09-22
+1403,Cobalt Security,1412.63,2025-09-22
+1404,Fabrico Supplies,4919.29,2025-09-22
+1405,Summit Cleaning Services,940.22,2025-09-23
+1406,Atlas Freight,3191.71,2025-09-23
+1407,Pioneer IT Support,1877.17,2025-09-23
+1408,Greenfield Utilities,665.13,2025-09-23
+1409,Lakeside Travel,281.80,2025-09-23
+1410,Lakeside Travel,611.28,2025-09-23
+1411,Cobalt Security,1625.65,2025-09-23
+1412,Northwind Office Supply,220.22,2025-09-24
+1413,Redwood Printing,457.74,2025-09-24
+1414,Redwood Printing,244.76,2025-09-24
+1415,Summit Cleaning Services,852.42,2025-09-25
+1416,Bluebird Catering,396.67,2025-09-25
+1417,Redwood Printing,196.59,2025-09-25
+1418,Orion Software Licenses,1420.66,2025-09-25
+1419,Lakeside Travel,1340.57,2025-09-25
+1420,Cobalt Security,1921.74,2025-09-25
+1421,Vertex Consulting,8180.21,2025-09-25
+1422,Summit Cleaning Services,825.78,2025-09-26
+1423,Bluebird Catering,304.58,2025-09-26
+1424,Harbor Legal LLP,5211.96,2025-09-26
+1425,Redwood Printing,192.22,2025-09-26
+1426,Maple Maintenance,337.14,2025-09-26
+1427,Maple Maintenance,210.11,2025-09-26
+1428,Fabrico Supplies,4980.44,2025-09-26
+1429,Greenfield Utilities,682.06,2025-09-27
+1430,Cobalt Security,1867.44,2025-09-27
+1431,Maple Maintenance,364.17,2025-09-27
+1432,Evergreen Landscaping,579.93,2025-09-27
+1433,Fabrico Supplies,4822.30,2025-09-27
+1434,Sterling Courier,80.49,2025-09-28
+1435,Evergreen Landscaping,898.77,2025-09-28
+1436,Northwind Office Supply,229.84,2025-09-29
+1437,Northwind Office Supply,134.19,2025-09-29
+1438,Bluebird Catering,231.79,2025-09-29
+1439,Atlas Freight,3955.09,2025-09-29
+1440,Orion Software Licenses,994.74,2025-09-29
+1441,Orion Software Licenses,895.30,2025-09-29
+1442,Maple Maintenance,354.05,2025-09-29
+1443,Sterling Courier,87.53,2025-09-29
+1444,Sterling Courier,98.56,2025-09-29
+1445,Northwind Office Supply,178.84,2025-09-30
+1446,Lakeside Travel,1382.79,2025-09-30
+1447,Vertex Consulting,7106.77,2025-09-30
+1448,Sterling Courier,63.51,2025-09-30
+1449,Sterling Courier,104.80,2025-09-30
+1450,Redwood Printing,204.91,2025-10-01
+1451,Orion Software Licenses,1416.67,2025-10-01
+1452,Cobalt Security,1771.51,2025-10-01
+1453,Cobalt Security,1856.10,2025-10-01
+1454,Vertex Consulting,12276.17,2025-10-01
+1455,Vertex Consulting,16089.24,2025-10-01
+1456,Evergreen Landscaping,244.26,2025-10-01
+1457,Northwind Office Supply,196.42,2025-10-02
+1458,Redwood Printing,378.61,2025-10-02
+1459,Lakeside Travel,775.17,2025-10-02
+1460,Lakeside Travel,563.26,2025-10-02
+1461,Maple Maintenance,211.23,2025-10-02
+1462,Evergreen Landscaping,569.59,2025-10-02
+1463,Fabrico Supplies,4959.67,2025-10-02
+1464,Northwind Office Supply,185.49,2025-10-03
+1465,Northwind Office Supply,170.01,2025-10-03
+1466,Summit Cleaning Services,1119.42,2025-10-03
+1467,Summit Cleaning Services,947.03,2025-10-03
+1468,Bluebird Catering,324.43,2025-10-03
+1469,Pioneer IT Support,1600.39,2025-10-03
+1470,Harbor Legal LLP,5219.47,2025-10-03
+1471,Lakeside Travel,948.64,2025-10-03
+1472,Northwind Office Supply,109.64,2025-10-04
+1473,Greenfield Utilities,923.77,2025-10-04
+1474,Keystone Insurance,2317.68,2025-10-04
+1475,Lakeside Travel,2968.63,2025-10-04
+1476,Cobalt Security,1724.89,2025-10-04
+1477,Sterling Courier,76.22,2025-10-04
+1478,Evergreen Landscaping,542.14,2025-10-04
+1479,Orion Software Licenses,1286.47,2025-10-05
+1480,Northwind Office Supply,168.43,2025-10-06
+1481,Summit Cleaning Services,944.28,2025-10-06
+1482,Pioneer IT Support,1353.97,2025-10-06
+1483,Pioneer IT Support,1473.56,2025-10-07
+1484,Greenfield Utilities,921.52,2025-10-07
+1485,Orion Software Licenses,1401.37,2025-10-07
+1486,Orion Software Licenses,1640.11,2025-10-07
+1487,Vertex Consulting,10218.02,2025-10-07
+1488,Northwind Office Supply,193.22,2025-10-08
+1489,Keystone Insurance,2216.10,2025-10-08
+1490,Fabrico Supplies,4886.11,2025-10-08
+1491,Fabrico Supplies,4938.55,2025-10-08
+1492,Northwind Office Supply,150.96,2025-10-09
+1493,Summit Cleaning Services,963.25,2025-10-09
+1494,Atlas Freight,3901.70,2025-10-09
+1495,Pioneer IT Support,1256.55,2025-10-09
+1496,Greenfield Utilities,802.61,2025-10-09
+1497,Harbor Legal LLP,11549.33,2025-10-09
+1498,Keystone Insurance,2141.02,2025-10-09
+1499,Cobalt Security,2293.14,2025-10-09
+1500,Maple Maintenance,335.85,2025-10-09
+1501,Summit Cleaning Services,877.21,2025-10-10
+1502,Atlas Freight,2544.85,2025-10-10
+1503,Atlas Freight,3221.94,2025-10-10
+1504,Atlas Freight,2531.16,2025-10-10
+1505,Greenfield Utilities,637.19,2025-10-10
+1506,Redwood Printing,137.26,2025-10-10
+1507,Orion Software Licenses,1433.99,2025-10-10
+1508,Cobalt Security,1462.36,2025-10-10
+1509,Fabrico Supplies,4845.54,2025-10-10
+1510,Northwind Office Supply,186.85,2025-10-11
+1511,Summit Cleaning Services,1015.70,2025-10-11
+1512,Lakeside Travel,914.35,2025-10-11
+1513,Sterling Courier,155.81,2025-10-11
+1514,Northwind Office Supply,132.87,2025-10-12
+1515,Bluebird Catering,369.92,2025-10-13
+1516,Greenfield Utilities,751.80,2025-10-13
+1517,Redwood Printing,316.51,2025-10-13
+1518,Cobalt Security,1842.11,2025-10-13
+1519,Greenfield Utilities,691.44,2025-10-14
+1520,Redwood Printing,240.64,2025-10-14
+1521,Lakeside Travel,759.25,2025-10-14
+1522,Maple Maintenance,286.89,2025-10-14
+1523,Evergreen Landscaping,647.41,2025-10-14
+1524,Fabrico Supplies,4888.19,2025-10-14
+1525,Atlas Freight,3198.29,2025-10-15
+1526,Orion Software Licenses,1655.99,2025-10-15
+1527,Orion Software Licenses,1504.70,2025-10-15
+1528,Cobalt Security,1756.98,2025-10-15
+1529,Evergreen Landscaping,473.87,2025-10-15
+1530,Orion Software Licenses,1655.99,2025-10-15
+1531,Bluebird Catering,474.90,2025-10-16
+1532,Greenfield Utilities,728.63,2025-10-16
+1533,Redwood Printing,95.98,2025-10-16
+1534,Lakeside Travel,657.13,2025-10-16
+1535,Cobalt Security,2017.01,2025-10-16
+1536,Maple Maintenance,280.27,2025-10-16
+1537,Sterling Courier,152.02,2025-10-16
+1538,Bluebird Catering,361.14,2025-10-17
+1539,Bluebird Catering,535.37,2025-10-17
+1540,Harbor Legal LLP,3475.82,2025-10-17
+1541,Redwood Printing,277.86,2025-10-17
+1542,Lakeside Travel,601.63,2025-10-17
+1543,Sterling Courier,212.29,2025-10-17
+1544,Evergreen Landscaping,673.71,2025-10-17
+1545,Northwind Office Supply,164.90,2025-10-18
+1546,Bluebird Catering,363.86,2025-10-18
+1547,Atlas Freight,2970.81,2025-10-18
+1548,Pioneer IT Support,1893.21,2025-10-18
+1549,Greenfield Utilities,676.64,2025-10-18
+1550,Harbor Legal LLP,6242.64,2025-10-18
+1551,Redwood Printing,190.18,2025-10-18
+1552,Orion Software Licenses,1090.06,2025-10-18
+1553,Lakeside Travel,415.95,2025-10-18
+1554,Sterling Courier,130.30,2025-10-18
+1555,Fabrico Supplies,4964.04,2025-10-18
+1556,Fabrico Supplies,4851.94,2025-10-18
+1557,Fabrico Supplies,4832.32,2025-10-18
+1558,Northwind Office Supply,233.51,2025-10-19
+1559,Summit Cleaning Services,779.97,2025-10-19
+1560,Northwind Office Supply,191.29,2025-10-20
+1561,Redwood Printing,162.69,2025-10-20
+1562,Redwood Printing,383.86,2025-10-20
+1563,Cobalt Security,1861.70,2025-10-20
+1564,Maple Maintenance,109.10,2025-10-20
+1565,Maple Maintenance,501.99,2025-10-20
+1566,Vertex Consulting,9000.00,2025-10-20
+1567,Fabrico Supplies,4844.85,2025-10-20
+1568,Fabrico Supplies,4979.50,2025-10-20
+1569,Bluebird Catering,651.67,2025-10-21
+1570,Pioneer IT Support,1714.92,2025-10-21
+1571,Lakeside Travel,315.54,2025-10-21
+1572,Fabrico Supplies,4809.03,2025-10-21
+1573,Atlas Freight,3324.58,2025-10-22
+1574,Greenfield Utilities,781.32,2025-10-22
+1575,Lakeside Travel,390.63,2025-10-22
+1576,Maple Maintenance,396.31,2025-10-22
+1577,Vertex Consulting,7409.13,2025-10-22
+1578,Northwind Office Supply,259.96,2025-10-23
+1579,Harbor Legal LLP,8349.88,2025-10-23
+1580,Lakeside Travel,490.27,2025-10-23
+1581,Cobalt Security,1916.84,2025-10-23
+1582,Fabrico Supplies,4963.91,2025-10-23
+1583,Sterling Courier,68.12,2025-10-24
+1584,Sterling Courier,143.31,2025-10-24
+1585,Evergreen Landscaping,584.17,2025-10-24
+1586,Fabrico Supplies,4936.36,2025-10-24
+1587,Atlas Freight,3967.54,2025-10-25
+1588,Harbor Legal LLP,5879.17,2025-10-25
+1589,Evergreen Landscaping,607.51,2025-10-25
+1590,Fabrico Supplies,4899.17,2025-10-25
+1591,Redwood Printing,223.49,2025-10-26
+1592,Orion Software Licenses,13028.78,2025-10-26
+1593,Northwind Office Supply,226.07,2025-10-27
+1594,Bluebird Catering,550.99,2025-10-27
+1595,Orion Software Licenses,1320.06,2025-10-27
+1596,Fabrico Supplies,4862.56,2025-10-27
+1597,Bluebird Catering,603.01,2025-10-28
+1598,Pioneer IT Support,1235.12,2025-10-28
+1599,Evergreen Landscaping,625.69,2025-10-28
+1600,Northwind Office Supply,184.51,2025-10-29
+1601,Keystone Insurance,2557.05,2025-10-29
+1602,Redwood Printing,372.99,2025-10-29
+1603,Lakeside Travel,543.74,2025-10-29
+1604,Lakeside Travel,995.26,2025-10-29
+1605,Redwood Printing,174.24,2025-10-30
+1606,Lakeside Travel,1289.48,2025-10-30
+1607,Cobalt Security,1838.12,2025-10-30
+1608,Maple Maintenance,299.06,2025-10-30
+1609,Sterling Courier,130.00,2025-10-30
+1610,Sterling Courier,55.74,2025-10-30
+1611,Cobalt Security,2000.00,2025-10-30
+1612,Orion Software Licenses,7642.25,2025-10-30
+1613,Summit Cleaning Services,1084.13,2025-10-31
+1614,Bluebird Catering,402.84,2025-10-31
+1615,Harbor Legal LLP,5144.52,2025-10-31
+1616,Vertex Consulting,5845.56,2025-10-31
+1617,Vertex Consulting,9479.45,2025-10-31
+1618,Sterling Courier,75.51,2025-10-31
+1619,Pioneer IT Support,1416.55,2025-11-01
+1620,Greenfield Utilities,630.30,2025-11-01
+1621,Greenfield Utilities,1086.82,2025-11-01
+1622,Redwood Printing,155.61,2025-11-01
+1623,Cobalt Security,2255.69,2025-11-01
+1624,Maple Maintenance,276.04,2025-11-01
+1625,Sterling Courier,101.40,2025-11-01
+1626,Fabrico Supplies,4945.00,2025-11-01
+1627,Bluebird Catering,378.70,2025-11-02
+1628,Pioneer IT Support,1775.54,2025-11-02
+1629,Harbor Legal LLP,6492.58,2025-11-02
+1630,Harbor Legal LLP,4359.77,2025-11-02
+1631,Harbor Legal LLP,6783.60,2025-11-02
+1632,Lakeside Travel,685.53,2025-11-02
+1633,Cobalt Security,2537.66,2025-11-02
+1634,Maple Maintenance,218.19,2025-11-02
+1635,Sterling Courier,84.90,2025-11-02
+1636,Summit Cleaning Services,970.55,2025-11-03
+1637,Bluebird Catering,285.26,2025-11-03
+1638,Cobalt Security,1708.35,2025-11-03
+1639,Sterling Courier,155.04,2025-11-03
+1640,Evergreen Landscaping,493.87,2025-11-03
+1641,Northwind Office Supply,191.47,2025-11-05
+1642,Bluebird Catering,334.81,2025-11-05
+1643,Keystone Insurance,2141.97,2025-11-05
+1644,Maple Maintenance,589.93,2025-11-05
+1645,Fabrico Supplies,4866.85,2025-11-05
+1646,Atlas Freight,3888.79,2025-11-06
+1647,Lakeside Travel,624.86,2025-11-06
+1648,Lakeside Travel,1053.69,2025-11-06
+1649,Maple Maintenance,376.38,2025-11-06
+1650,Pioneer IT Support,1487.69,2025-11-07
+1651,Harbor Legal LLP,8236.35,2025-11-07
+1652,Keystone Insurance,2319.74,2025-11-07
+1653,Orion Software Licenses,890.87,2025-11-07
+1654,Cobalt Security,1686.54,2025-11-07
+1655,Fabrico Supplies,4922.63,2025-11-07
+1656,Harbor Legal LLP,6717.42,2025-11-08
+1657,Harbor Legal LLP,5769.49,2025-11-08
+1658,Redwood Printing,383.65,2025-11-08
+1659,Cobalt Security,1740.85,2025-11-08
+1660,Summit Cleaning Services,832.40,2025-11-09
+1661,Pioneer IT Support,1651.46,2025-11-09
+1662,Pioneer IT Support,1568.25,2025-11-09
+1663,Maple Maintenance,308.30,2025-11-09
+1664,Vertex Consulting,8629.39,2025-11-09
+1665,Sterling Courier,89.50,2025-11-09
+1666,Sterling Courier,120.17,2025-11-09
+1667,Atlas Freight,3498.32,2025-11-10
+1668,Keystone Insurance,2997.92,2025-11-10
+1669,Maple Maintenance,232.05,2025-11-10
+1670,Maple Maintenance,370.41,2025-11-10
+1671,Maple Maintenance,297.79,2025-11-10
+1672,Sterling Courier,113.19,2025-11-10
+1673,Sterling Courier,143.38,2025-11-10
+1674,Evergreen Landscaping,417.81,2025-11-10
+1675,Bluebird Catering,279.98,2025-11-11
+1676,Atlas Freight,2603.28,2025-11-11
+1677,Pioneer IT Support,1693.82,2025-11-11
+1678,Orion Software Licenses,1036.58,2025-11-11
+1679,Lakeside Travel,643.89,2025-11-11
+1680,Fabrico Supplies,4864.51,2025-11-11
+1681,Fabrico Supplies,4901.22,2025-11-11
+1682,Pioneer IT Support,1410.47,2025-11-12
+1683,Greenfield Utilities,869.99,2025-11-12
+1684,Greenfield Utilities,893.00,2025-11-12
+1685,Harbor Legal LLP,3609.38,2025-11-12
+1686,Orion Software Licenses,1101.83,2025-11-12
+1687,Maple Maintenance,219.41,2025-11-12
+1688,Vertex Consulting,7365.84,2025-11-12
+1689,Sterling Courier,115.48,2025-11-12
+1690,Sterling Courier,58.18,2025-11-12
+1691,Orion Software Licenses,1000.00,2025-11-12
+1692,Bluebird Catering,266.76,2025-11-13
+1693,Harbor Legal LLP,3433.12,2025-11-13
+1694,Orion Software Licenses,919.74,2025-11-13
+1695,Sterling Courier,94.45,2025-11-13
+1696,Northwind Office Supply,137.62,2025-11-14
+1697,Greenfield Utilities,606.23,2025-11-14
+1698,Redwood Printing,492.77,2025-11-14
+1699,Orion Software Licenses,1370.20,2025-11-14
+1700,Cobalt Security,1935.58,2025-11-14
+1701,Maple Maintenance,220.95,2025-11-14
+1702,Summit Cleaning Services,633.95,2025-11-15
+1703,Keystone Insurance,2033.09,2025-11-15
+1704,Orion Software Licenses,1252.34,2025-11-16
+1705,Maple Maintenance,220.72,2025-11-16
+1706,Evergreen Landscaping,491.72,2025-11-16
+1707,Summit Cleaning Services,865.40,2025-11-17
+1708,Summit Cleaning Services,820.92,2025-11-17
+1709,Orion Software Licenses,1577.65,2025-11-17
+1710,Lakeside Travel,218.44,2025-11-17
+1711,Cobalt Security,2793.40,2025-11-17
+1712,Vertex Consulting,8076.85,2025-11-17
+1713,Sterling Courier,95.69,2025-11-17
+1714,Pioneer IT Support,15886.75,2025-11-17
+1715,Fabrico Supplies,4977.58,2025-11-17
+1716,Northwind Office Supply,139.40,2025-11-18
+1717,Harbor Legal LLP,3455.86,2025-11-18
+1718,Evergreen Landscaping,757.72,2025-11-18
+1719,Northwind Office Supply,222.38,2025-11-19
+1720,Pioneer IT Support,1531.42,2025-11-19
+1721,Greenfield Utilities,896.24,2025-11-19
+1722,Keystone Insurance,2621.96,2025-11-19
+1723,Lakeside Travel,347.82,2025-11-19
+1724,Maple Maintenance,333.01,2025-11-19
+1725,Maple Maintenance,334.32,2025-11-19
+1726,Atlas Freight,3199.60,2025-11-20
+1727,Atlas Freight,3074.99,2025-11-20
+1728,Harbor Legal LLP,4547.05,2025-11-20
+1729,Lakeside Travel,546.86,2025-11-20
+1730,Fabrico Supplies,4974.02,2025-11-20
+1731,Bluebird Catering,308.57,2025-11-21
+1732,Greenfield Utilities,694.87,2025-11-21
+1733,Harbor Legal LLP,5643.86,2025-11-21
+1734,Orion Software Licenses,1076.39,2025-11-21
+1735,Cobalt Security,2130.01,2025-11-21
+1736,Summit Cleaning Services,779.62,2025-11-22
+1737,Atlas Freight,2980.87,2025-11-22
+1738,Lakeside Travel,807.51,2025-11-22
+1739,Fabrico Supplies,4838.33,2025-11-22
+1740,Keystone Insurance,2468.19,2025-11-23
+1741,Cobalt Security,1862.49,2025-11-23
+1742,Cobalt Security,1884.17,2025-11-23
+1743,Maple Maintenance,461.31,2025-11-23
+1744,Sterling Courier,74.66,2025-11-23
+1745,Fabrico Supplies,4850.91,2025-11-23
+1746,Northwind Office Supply,225.76,2025-11-24
+1747,Bluebird Catering,321.67,2025-11-24
+1748,Atlas Freight,3431.13,2025-11-24
+1749,Atlas Freight,3743.98,2025-11-24
+1750,Pioneer IT Support,1794.68,2025-11-24
+1751,Keystone Insurance,2576.04,2025-11-24
+1752,Maple Maintenance,391.45,2025-11-24
+1753,Sterling Courier,107.62,2025-11-24
+1754,Evergreen Landscaping,448.09,2025-11-24
+1755,Evergreen Landscaping,424.59,2025-11-24
+1756,Fabrico Supplies,4873.09,2025-11-24
+1757,Atlas Freight,2712.11,2025-11-25
+1758,Pioneer IT Support,1383.01,2025-11-25
+1759,Greenfield Utilities,914.45,2025-11-25
+1760,Fabrico Supplies,4919.73,2025-11-25
+1761,Northwind Office Supply,140.73,2025-11-26
+1762,Bluebird Catering,641.85,2025-11-26
+1763,Atlas Freight,2963.99,2025-11-26
+1764,Evergreen Landscaping,624.28,2025-11-26
+1765,Fabrico Supplies,4860.27,2025-11-26
+1766,Northwind Office Supply,160.34,2025-11-27
+1767,Bluebird Catering,382.03,2025-11-27
+1768,Atlas Freight,2705.52,2025-11-27
+1769,Greenfield Utilities,844.68,2025-11-27
+1770,Harbor Legal LLP,6093.66,2025-11-27
+1771,Cobalt Security,1813.12,2025-11-27
+1772,Maple Maintenance,487.08,2025-11-27
+1773,Sterling Courier,92.83,2025-11-27
+1774,Evergreen Landscaping,513.30,2025-11-27
+1775,Summit Cleaning Services,910.66,2025-11-28
+1776,Bluebird Catering,334.70,2025-11-28
+1777,Bluebird Catering,533.40,2025-11-28
+1778,Greenfield Utilities,841.13,2025-11-28
+1779,Lakeside Travel,609.78,2025-11-28
+1780,Sterling Courier,72.64,2025-11-28
+1781,Evergreen Landscaping,559.43,2025-11-28
+1782,Fabrico Supplies,4975.39,2025-11-28
+1783,Harbor Legal LLP,7063.87,2025-11-29
+1784,Harbor Legal LLP,6315.61,2025-11-29
+1785,Harbor Legal LLP,4821.16,2025-11-29
+1786,Orion Software Licenses,1182.43,2025-11-29
+1787,Lakeside Travel,327.58,2025-11-29
+1788,Fabrico Supplies,4898.11,2025-11-29
+1789,Summit Cleaning Services,1133.51,2025-11-30
+1790,Bluebird Catering,366.58,2025-11-30
+1791,Greenfield Utilities,591.54,2025-11-30
+1792,Fabrico Supplies,4951.17,2025-11-30
+1793,Northwind Office Supply,225.37,2025-12-01
+1794,Pioneer IT Support,1486.66,2025-12-01
+1795,Lakeside Travel,804.26,2025-12-01
+1796,Sterling Courier,89.32,2025-12-01
+1797,Evergreen Landscaping,685.90,2025-12-01
+1798,Northwind Office Supply,167.56,2025-12-02
+1799,Northwind Office Supply,179.43,2025-12-02
+1800,Bluebird Catering,497.99,2025-12-02
+1801,Redwood Printing,248.94,2025-12-02
+1802,Lakeside Travel,1260.77,2025-12-02
+1803,Bluebird Catering,452.57,2025-12-03
+1804,Atlas Freight,3485.62,2025-12-03
+1805,Redwood Printing,268.58,2025-12-03
+1806,Cobalt Security,2053.14,2025-12-03
+1807,Fabrico Supplies,4807.10,2025-12-03
+1808,Summit Cleaning Services,1168.17,2025-12-04
+1809,Bluebird Catering,582.94,2025-12-04
+1810,Greenfield Utilities,823.54,2025-12-04
+1811,Orion Software Licenses,1277.66,2025-12-04
+1812,Cobalt Security,1477.45,2025-12-04
+1813,Maple Maintenance,282.82,2025-12-04
+1814,Cobalt Security,2000.00,2025-12-04
+1815,Pioneer IT Support,1383.72,2025-12-05
+1816,Greenfield Utilities,730.40,2025-12-05
+1817,Redwood Printing,436.78,2025-12-05
+1818,Redwood Printing,302.72,2025-12-05
+1819,Lakeside Travel,1863.65,2025-12-05
+1820,Fabrico Supplies,4894.85,2025-12-05
+1821,Northwind Office Supply,197.96,2025-12-06
+1822,Summit Cleaning Services,1227.88,2025-12-06
+1823,Summit Cleaning Services,908.14,2025-12-06
+1824,Atlas Freight,2648.11,2025-12-06
+1825,Pioneer IT Support,1371.91,2025-12-06
+1826,Keystone Insurance,2722.64,2025-12-06
+1827,Redwood Printing,275.64,2025-12-06
+1828,Redwood Printing,351.04,2025-12-06
+1829,Vertex Consulting,9068.01,2025-12-06
+1830,Vertex Consulting,5889.99,2025-12-06
+1831,Fabrico Supplies,4806.61,2025-12-06
+1832,Bluebird Catering,310.90,2025-12-07
+1833,Evergreen Landscaping,666.63,2025-12-07
+1834,Orion Software Licenses,1185.96,2025-12-08
+1835,Evergreen Landscaping,819.37,2025-12-08
+1836,Evergreen Landscaping,700.20,2025-12-08
+1837,Fabrico Supplies,4895.53,2025-12-08
+1838,Summit Cleaning Services,857.56,2025-12-09
+1839,Bluebird Catering,306.58,2025-12-09
+1840,Northwind Office Supply,143.82,2025-12-10
+1841,Bluebird Catering,297.99,2025-12-10
+1842,Bluebird Catering,717.96,2025-12-10
+1843,Greenfield Utilities,520.72,2025-12-10
+1844,Maple Maintenance,244.97,2025-12-10
+1845,Fabrico Supplies,4970.39,2025-12-10
+1846,Fabrico Supplies,4931.23,2025-12-10
+1847,Northwind Office Supply,170.84,2025-12-11
+1848,Summit Cleaning Services,1407.63,2025-12-11
+1849,Pioneer IT Support,1545.40,2025-12-11
+1850,Greenfield Utilities,678.72,2025-12-11
+1851,Greenfield Utilities,684.47,2025-12-11
+1852,Harbor Legal LLP,11449.56,2025-12-11
+1853,Orion Software Licenses,1430.98,2025-12-11
+1854,Lakeside Travel,492.54,2025-12-11
+1855,Maple Maintenance,291.75,2025-12-11
+1856,Sterling Courier,166.36,2025-12-11
+1857,Sterling Courier,91.36,2025-12-11
+1858,Northwind Office Supply,129.05,2025-12-12
+1859,Northwind Office Supply,157.02,2025-12-12
+1860,Summit Cleaning Services,1232.22,2025-12-12
+1861,Bluebird Catering,264.78,2025-12-12
+1862,Cobalt Security,2151.62,2025-12-12
+1863,Sterling Courier,108.01,2025-12-12
+1864,Fabrico Supplies,4819.01,2025-12-12
+1865,Northwind Office Supply,158.04,2025-12-14
+1866,Bluebird Catering,399.39,2025-12-14
+1867,Bluebird Catering,324.84,2025-12-14
+1868,Atlas Freight,3800.46,2025-12-14
+1869,Greenfield Utilities,758.84,2025-12-14
+1870,Redwood Printing,168.88,2025-12-14
+1871,Maple Maintenance,207.67,2025-12-14
+1872,Maple Maintenance,319.15,2025-12-14
+1873,Vertex Consulting,5331.21,2025-12-14
+1874,Sterling Courier,111.37,2025-12-14
+1875,Sterling Courier,57.04,2025-12-14
+1876,Evergreen Landscaping,690.26,2025-12-14
+1877,Evergreen Landscaping,720.66,2025-12-14
+1878,Bluebird Catering,399.39,2025-12-14
+1879,Atlas Freight,3497.13,2025-12-15
+1880,Pioneer IT Support,1315.09,2025-12-15
+1881,Redwood Printing,218.39,2025-12-15
+1882,Redwood Printing,103.69,2025-12-15
+1883,Redwood Printing,324.25,2025-12-15
+1884,Redwood Printing,443.92,2025-12-15
+1885,Summit Cleaning Services,849.38,2025-12-16
+1886,Bluebird Catering,460.13,2025-12-16
+1887,Harbor Legal LLP,6614.40,2025-12-16
+1888,Redwood Printing,166.64,2025-12-16
+1889,Redwood Printing,321.95,2025-12-16
+1890,Orion Software Licenses,1125.17,2025-12-16
+1891,Northwind Office Supply,206.12,2025-12-17
+1892,Atlas Freight,4432.17,2025-12-17
+1893,Atlas Freight,3105.55,2025-12-17
+1894,Lakeside Travel,810.65,2025-12-17
+1895,Lakeside Travel,1335.32,2025-12-17
+1896,Maple Maintenance,385.71,2025-12-17
+1897,Vertex Consulting,8540.01,2025-12-17
+1898,Sterling Courier,86.29,2025-12-17
+1899,Sterling Courier,89.70,2025-12-17
+1900,Evergreen Landscaping,614.56,2025-12-17
+1901,Vertex Consulting,9000.00,2025-12-17
+1902,Fabrico Supplies,4845.67,2025-12-17
+1903,Fabrico Supplies,4971.60,2025-12-17
+1904,Summit Cleaning Services,945.24,2025-12-18
+1905,Summit Cleaning Services,1045.38,2025-12-18
+1906,Bluebird Catering,321.46,2025-12-18
+1907,Pioneer IT Support,1487.34,2025-12-18
+1908,Keystone Insurance,2698.94,2025-12-18
+1909,Redwood Printing,287.31,2025-12-18
+1910,Cobalt Security,1639.69,2025-12-18
+1911,Maple Maintenance,251.17,2025-12-18
+1912,Evergreen Landscaping,522.72,2025-12-18
+1913,Fabrico Supplies,4849.53,2025-12-18
+1914,Atlas Freight,3016.78,2025-12-19
+1915,Pioneer IT Support,1632.72,2025-12-19
+1916,Harbor Legal LLP,3192.00,2025-12-19
+1917,Keystone Insurance,2617.58,2025-12-19
+1918,Redwood Printing,355.39,2025-12-19
+1919,Redwood Printing,442.81,2025-12-19
+1920,Cobalt Security,1970.24,2025-12-19
+1921,Maple Maintenance,315.96,2025-12-19
+1922,Sterling Courier,96.99,2025-12-19
+1923,Summit Cleaning Services,6184.17,2025-12-19
+1924,Summit Cleaning Services,789.86,2025-12-20
+1925,Atlas Freight,3402.48,2025-12-20
+1926,Pioneer IT Support,1812.38,2025-12-20
+1927,Cobalt Security,1673.99,2025-12-20
+1928,Greenfield Utilities,500.76,2025-12-21
+1929,Orion Software Licenses,1137.45,2025-12-21
+1930,Evergreen Landscaping,421.48,2025-12-21
+1931,Northwind Office Supply,147.11,2025-12-22
+1932,Greenfield Utilities,956.78,2025-12-22
+1933,Harbor Legal LLP,5373.66,2025-12-22
+1934,Redwood Printing,291.90,2025-12-22
+1935,Redwood Printing,254.66,2025-12-22
+1936,Lakeside Travel,1282.43,2025-12-22
+1937,Evergreen Landscaping,425.86,2025-12-22
+1938,Northwind Office Supply,200.17,2025-12-23
+1939,Northwind Office Supply,209.73,2025-12-23
+1940,Northwind Office Supply,146.50,2025-12-23
+1941,Greenfield Utilities,767.06,2025-12-23
+1942,Greenfield Utilities,740.54,2025-12-23
+1943,Orion Software Licenses,1216.72,2025-12-23
+1944,Maple Maintenance,194.95,2025-12-23
+1945,Sterling Courier,97.97,2025-12-23
+1946,Sterling Courier,71.97,2025-12-23
+1947,Fabrico Supplies,4850.66,2025-12-23
+1948,Harbor Legal LLP,6965.42,2025-12-24
+1949,Keystone Insurance,2094.06,2025-12-24
+1950,Lakeside Travel,351.99,2025-12-24
+1951,Cobalt Security,1875.11,2025-12-24
+1952,Sterling Courier,62.19,2025-12-24
+1953,Evergreen Landscaping,630.76,2025-12-24
+1954,Fabrico Supplies,4956.64,2025-12-24
+1955,Keystone Insurance,2765.96,2025-12-25
+1956,Cobalt Security,1814.09,2025-12-25
+1957,Maple Maintenance,211.61,2025-12-25
+1958,Sterling Courier,117.72,2025-12-25
+1959,Northwind Office Supply,197.44,2025-12-26
+1960,Northwind Office Supply,215.88,2025-12-26
+1961,Summit Cleaning Services,673.96,2025-12-26
+1962,Greenfield Utilities,764.25,2025-12-26
+1963,Cobalt Security,1799.13,2025-12-26
+1964,Sterling Courier,155.56,2025-12-26
+1965,Evergreen Landscaping,850.60,2025-12-26
+1966,Fabrico Supplies,4837.67,2025-12-26
+1967,Bluebird Catering,320.85,2025-12-27
+1968,Pioneer IT Support,1507.44,2025-12-27
+1969,Greenfield Utilities,844.63,2025-12-27
+1970,Harbor Legal LLP,6417.10,2025-12-27
+1971,Keystone Insurance,2261.79,2025-12-27
+1972,Maple Maintenance,349.05,2025-12-27
+1973,Sterling Courier,78.14,2025-12-27
+1974,Atlas Freight,3459.99,2025-12-28
+1975,Maple Maintenance,417.21,2025-12-28
+1976,Maple Maintenance,417.21,2025-12-28
+1977,Summit Cleaning Services,1164.62,2025-12-29
+1978,Bluebird Catering,454.19,2025-12-29
+1979,Greenfield Utilities,1011.43,2025-12-29
+1980,Maple Maintenance,338.52,2025-12-29
+1981,Evergreen Landscaping,434.36,2025-12-29
+1982,Atlas Freight,2700.08,2025-12-30
+1983,Harbor Legal LLP,5568.96,2025-12-30
+1984,Maple Maintenance,557.10,2025-12-30
+1985,Sterling Courier,96.50,2025-12-30
+1986,Redwood Printing,363.73,2025-12-31
+1987,Lakeside Travel,281.24,2025-12-31
+1988,Maple Maintenance,229.52,2025-12-31
+1989,Maple Maintenance,244.55,2025-12-31
+1990,Vertex Consulting,12300.78,2025-12-31
