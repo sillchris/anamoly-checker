@@ -61,3 +61,54 @@ def test_limit_must_be_positive():
     response = client.get("/transactions", params={"limit": 0})
 
     assert response.status_code == 422
+
+
+ANOMALY_SAMPLE = [
+    Transaction(1, "Acme Corp", Decimal("123.45"), date(2026, 1, 15)),
+    Transaction(2, "Acme Corp", Decimal("123.45"), date(2026, 1, 15)),
+    Transaction(3, "Atlas Freight", Decimal("5000.00"), date(2026, 3, 1)),
+]
+
+
+def test_anomalies_combines_all_rules(monkeypatch):
+    monkeypatch.setattr("app.api.routes.fetch_transactions", lambda **kwargs: ANOMALY_SAMPLE)
+
+    response = client.get("/anomalies")
+
+    assert response.status_code == 200
+    assert [(r["id"], r["rule"]) for r in response.json()] == [
+        (2, "duplicate"),
+        (3, "round_number"),
+    ]
+    assert response.json()[1]["amount"] == "5000.00"
+
+
+def test_anomalies_can_be_limited_to_one_rule(monkeypatch):
+    monkeypatch.setattr("app.api.routes.fetch_transactions", lambda **kwargs: ANOMALY_SAMPLE)
+
+    response = client.get("/anomalies", params={"rule": "round_number"})
+
+    assert [r["id"] for r in response.json()] == [3]
+
+
+def test_anomalies_can_be_filtered_by_date(monkeypatch):
+    monkeypatch.setattr("app.api.routes.fetch_transactions", lambda **kwargs: ANOMALY_SAMPLE)
+
+    response = client.get("/anomalies", params={"start": "2026-02-01"})
+
+    assert [r["id"] for r in response.json()] == [3]
+
+
+def test_anomalies_rejects_an_unknown_rule():
+    response = client.get("/anomalies", params={"rule": "magic"})
+
+    assert response.status_code == 422
+
+
+def test_benford_needs_enough_data(monkeypatch):
+    monkeypatch.setattr("app.api.routes.fetch_transactions", lambda **kwargs: ANOMALY_SAMPLE)
+
+    response = client.get("/anomalies/benford")
+
+    assert response.status_code == 422
+    assert "at least" in response.json()["detail"]
