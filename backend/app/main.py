@@ -8,6 +8,8 @@ Interactive docs are served at http://localhost:8000/docs
 
 from fastapi import FastAPI
 
+from app.api.routes import router
+
 app = FastAPI(
     title="Anomaly Checker",
     description="Flags suspicious ledger transactions: duplicates, round numbers, "
@@ -20,3 +22,6 @@ app = FastAPI(
 def health() -> dict[str, str]:
     """Liveness check, used by deployment tooling and as a quick smoke test."""
     return {"status": "ok"}
+
+
+app.include_router(router)
