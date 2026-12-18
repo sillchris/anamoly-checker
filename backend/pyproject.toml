@@ -7,7 +7,7 @@ name = "anomaly-checker"
 version = "0.1.0"
 description = "Audit analytics tool that flags suspicious ledger transactions"
 requires-python = ">=3.11"
-dependencies = []  # add fastapi, sqlalchemy, etc. as you build the API
+dependencies = ["psycopg[binary]>=3.2"]  # add fastapi, sqlalchemy, etc. as you build the API
 
 [project.optional-dependencies]
 dev = [
