@@ -1,4 +1,4 @@
-"""Postgres access: connect, load the ledger CSV, and read transactions back.
+"""Postgres access: connect, load ledger data, and read transactions back.
 
 The connection URL comes from the DATABASE_URL environment variable. If it is
 not set, the local default below is used, which matches docker-compose.yaml
@@ -10,15 +10,14 @@ Run this module to load the sample ledger:
 
 from __future__ import annotations
 
-import csv
 import os
 from datetime import date
-from decimal import Decimal
 from pathlib import Path
 from typing import Any
 
 import psycopg
 
+from app.ingest import parse_ledger
 from app.models import Transaction
 
 DEFAULT_URL = "postgresql://anomaly:anomaly@localhost:5432/anomaly"
@@ -40,31 +39,32 @@ def get_connection() -> psycopg.Connection[tuple[Any, ...]]:
     return psycopg.connect(os.environ.get("DATABASE_URL", DEFAULT_URL))
 
 
-def load_csv(path: str | Path = DEFAULT_CSV) -> int:
-    """Insert ledger rows from a CSV file and return how many were new.
+def _count_rows(cur: psycopg.Cursor[tuple[Any, ...]]) -> int:
+    cur.execute("SELECT COUNT(*) FROM transactions")
+    row = cur.fetchone()
+    if row is None:
+        raise RuntimeError("COUNT(*) returned no row")
+    return int(row[0])
 
-    Safe to run more than once: rows whose id already exists are skipped.
-    Amounts are parsed as Decimal, never float.
+
+def insert_transactions(txns: list[Transaction]) -> int:
+    """Insert transactions and return how many were new.
+
+    Safe to run more than once: rows whose id already exists are skipped, not
+    overwritten. All rows go in as a single database transaction.
     """
-    with open(path, newline="") as f:
-        rows = [
-            (
-                int(r["id"]),
-                r["vendor"],
-                Decimal(r["amount"]),
-                date.fromisoformat(r["posted"]),
-            )
-            for r in csv.DictReader(f)
-        ]
-
+    rows = [(t.id, t.vendor, t.amount, t.posted) for t in txns]
     with get_connection() as conn, conn.cursor() as cur:
-        cur.execute("SELECT COUNT(*) FROM transactions")
-        before = cur.fetchone()[0]  # type: ignore[index]
+        before = _count_rows(cur)
         cur.executemany(INSERT_SQL, rows)
-        cur.execute("SELECT COUNT(*) FROM transactions")
-        after = cur.fetchone()[0]  # type: ignore[index]
+        after = _count_rows(cur)
+    return after - before
 
-    return int(after - before)
+
+def load_csv(path: str | Path = DEFAULT_CSV) -> int:
+    """Validate a ledger CSV file and insert it. Returns how many rows were new."""
+    text = Path(path).read_text(encoding="utf-8-sig")
+    return insert_transactions(parse_ledger(text))
 
 
 def fetch_transactions(

@@ -47,8 +47,13 @@ VENDORS: list[tuple[str, float, float, int]] = [
 ]
 
 # Vendors with tight pricing: planted outliers stand out clearly here.
-OUTLIER_VENDORS = ["Pioneer IT Support", "Keystone Insurance", "Orion Software Licenses",
-                   "Cobalt Security", "Summit Cleaning Services"]
+OUTLIER_VENDORS = [
+    "Pioneer IT Support",
+    "Keystone Insurance",
+    "Orion Software Licenses",
+    "Cobalt Security",
+    "Summit Cleaning Services",
+]
 
 # One vendor whose amounts cluster just under a 5,000 approval limit.
 SUSPICIOUS_VENDOR = "Fabrico Supplies"
@@ -85,7 +90,13 @@ def build_rows(rng: random.Random) -> list[Row]:
 
     def add(vendor: str, amount: Decimal, posted: date, **kw: object) -> Row:
         nonlocal uid
-        row = Row(uid=uid, vendor=vendor, amount=amount, posted=posted, **kw)  # type: ignore[arg-type]
+        row = Row(
+            uid=uid,
+            vendor=vendor,
+            amount=amount,
+            posted=posted,
+            **kw,  # type: ignore[arg-type]
+        )
         uid += 1
         rows.append(row)
         return row
@@ -100,9 +111,14 @@ def build_rows(rng: random.Random) -> list[Row]:
 
     # 1. Exact duplicates of existing rows.
     for original in rng.sample(normal, N_DUPLICATES):
-        add(original.vendor, original.amount, original.posted,
-            kind="duplicate", note=f"copy of an earlier {original.vendor} payment",
-            dup_of=original.uid)
+        add(
+            original.vendor,
+            original.amount,
+            original.posted,
+            kind="duplicate",
+            note=f"copy of an earlier {original.vendor} payment",
+            dup_of=original.uid,
+        )
 
     # 2. Round-number payments, set near the vendor's typical amount so they are
     #    round but NOT statistical outliers (isolates the round-number rule).
@@ -110,22 +126,37 @@ def build_rows(rng: random.Random) -> list[Row]:
     for _ in range(N_ROUND):
         vendor, typical, _, _ = rng.choice(round_candidates)
         round_amount = max(500, round(typical / 500) * 500)
-        add(vendor, money(round_amount), random_date(rng),
-            kind="round_number", note=f"exactly {round_amount}")
+        add(
+            vendor,
+            money(round_amount),
+            random_date(rng),
+            kind="round_number",
+            note=f"exactly {round_amount}",
+        )
 
     # 3. Outliers: 6x to 12x the vendor's typical amount, at vendors with tight pricing.
     typical_by_vendor = {v: t for v, t, _, _ in VENDORS}
     for _ in range(N_OUTLIERS):
         vendor = rng.choice(OUTLIER_VENDORS)
         factor = rng.uniform(6, 12)
-        add(vendor, money(typical_by_vendor[vendor] * factor), random_date(rng),
-            kind="outlier", note=f"{factor:.1f}x the usual {vendor} amount")
+        add(
+            vendor,
+            money(typical_by_vendor[vendor] * factor),
+            random_date(rng),
+            kind="outlier",
+            note=f"{factor:.1f}x the usual {vendor} amount",
+        )
 
     # 4. Benford violation: a consistent vendor, every amount just under 5,000.
     #    Individually unremarkable (not outliers), but the digit pattern is wrong.
     for _ in range(SUSPICIOUS_COUNT):
-        add(SUSPICIOUS_VENDOR, money(rng.uniform(4800, 4990)), random_date(rng),
-            kind="benford_vendor", note="amount just under a 5,000 approval limit")
+        add(
+            SUSPICIOUS_VENDOR,
+            money(rng.uniform(4800, 4990)),
+            random_date(rng),
+            kind="benford_vendor",
+            note="amount just under a 5,000 approval limit",
+        )
 
     return rows
 

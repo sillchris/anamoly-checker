@@ -112,3 +112,60 @@ def test_benford_needs_enough_data(monkeypatch):
 
     assert response.status_code == 422
     assert "at least" in response.json()["detail"]
+
+
+VALID_CSV = b"id,vendor,amount,posted\n1,Acme Corp,100.50,2026-01-15\n2,Atlas,3200.00,2026-02-01\n"
+
+
+def upload(content: bytes):
+    return client.post("/upload", files={"file": ("ledger.csv", content, "text/csv")})
+
+
+def test_upload_reports_inserted_and_skipped_rows(monkeypatch):
+    monkeypatch.setattr("app.api.routes.insert_transactions", lambda txns: 1)
+
+    response = upload(VALID_CSV)
+
+    assert response.status_code == 200
+    assert response.json() == {"rows_in_file": 2, "inserted": 1, "skipped_existing": 1}
+
+
+def test_upload_passes_parsed_transactions_to_the_database_layer(monkeypatch):
+    received = []
+
+    def fake_insert(txns):
+        received.extend(txns)
+        return len(txns)
+
+    monkeypatch.setattr("app.api.routes.insert_transactions", fake_insert)
+
+    upload(VALID_CSV)
+
+    assert [(t.id, t.amount) for t in received] == [(1, Decimal("100.50")), (2, Decimal("3200.00"))]
+
+
+def test_upload_rejects_invalid_rows_and_stores_nothing(monkeypatch):
+    def fail_if_called(txns):
+        raise AssertionError("nothing should be stored for an invalid file")
+
+    monkeypatch.setattr("app.api.routes.insert_transactions", fail_if_called)
+
+    response = upload(b"id,vendor,amount,posted\n1,Acme,abc,2026-01-15\n")
+
+    assert response.status_code == 422
+    assert response.json()["detail"]["errors"] == ["line 2: amount must be a number"]
+
+
+def test_upload_rejects_files_that_are_too_large(monkeypatch):
+    monkeypatch.setattr("app.api.routes.MAX_UPLOAD_BYTES", 10)
+
+    response = upload(VALID_CSV)
+
+    assert response.status_code == 413
+
+
+def test_upload_rejects_non_utf8_files():
+    response = upload(b"id,vendor,amount,posted\n1,Caf\xe9,100,2026-01-15\n")
+
+    assert response.status_code == 422
+    assert response.json()["detail"] == "File must be UTF-8 text"

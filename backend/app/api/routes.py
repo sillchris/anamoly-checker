@@ -4,17 +4,19 @@ from dataclasses import asdict
 from datetime import date
 from typing import Annotated, Literal, Self
 
-from fastapi import APIRouter, HTTPException, Query
+from fastapi import APIRouter, HTTPException, Query, UploadFile
 from pydantic import BaseModel
 
 from app.anomalies import RULES, Anomaly, detect_anomalies
-from app.db import fetch_transactions
+from app.db import fetch_transactions, insert_transactions
+from app.ingest import LedgerFormatError, parse_ledger
 from app.models import Transaction
 from app.rules.benford import benford_test
 
 router = APIRouter()
 
 RuleName = Literal["duplicate", "round_number", "outlier"]
+MAX_UPLOAD_BYTES = 5 * 1024 * 1024
 
 
 class TransactionOut(BaseModel):
@@ -52,6 +54,12 @@ class AnomalyOut(BaseModel):
             amount=str(a.amount),
             posted=a.posted,
         )
+
+
+class UploadOut(BaseModel):
+    rows_in_file: int
+    inserted: int
+    skipped_existing: int
 
 
 class BenfordOut(BaseModel):
@@ -119,3 +127,37 @@ def benford(vendor: str | None = None) -> BenfordOut:
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc
     return BenfordOut(**asdict(result))
+
+
+@router.post("/upload", response_model=UploadOut)
+def upload_ledger(file: UploadFile) -> UploadOut:
+    """Load a ledger CSV with columns id, vendor, amount, posted (YYYY-MM-DD).
+
+    The whole file is validated first; if any row is bad, nothing is stored and
+    the response lists the problems with their line numbers. Rows whose id is
+    already in the database are skipped, not overwritten, and counted in
+    skipped_existing. Maximum file size is 5 MB.
+    """
+    data = file.file.read(MAX_UPLOAD_BYTES + 1)
+    if len(data) > MAX_UPLOAD_BYTES:
+        raise HTTPException(status_code=413, detail="File is larger than 5 MB")
+
+    try:
+        text = data.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        raise HTTPException(status_code=422, detail="File must be UTF-8 text") from None
+
+    try:
+        txns = parse_ledger(text)
+    except LedgerFormatError as exc:
+        raise HTTPException(
+            status_code=422,
+            detail={"message": "Invalid ledger file", "errors": exc.errors},
+        ) from exc
+
+    inserted = insert_transactions(txns)
+    return UploadOut(
+        rows_in_file=len(txns),
+        inserted=inserted,
+        skipped_existing=len(txns) - inserted,
+    )
