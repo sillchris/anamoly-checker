@@ -7,6 +7,7 @@ Interactive docs are served at http://localhost:8000/docs
 """
 
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 
 from app.api.routes import router
 
@@ -15,6 +16,14 @@ app = FastAPI(
     description="Flags suspicious ledger transactions: duplicates, round numbers, "
     "statistical outliers, and Benford's Law deviations.",
     version="0.1.0",
+)
+
+# Let the Vite dev server (a different port) call this API from the browser.
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    allow_methods=["GET", "POST"],
+    allow_headers=["*"],
 )
 
 
