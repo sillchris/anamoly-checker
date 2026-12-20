@@ -1,0 +1,171 @@
+# Anomaly Checker
+
+![CI](https://github.com/YOUR-USERNAME/YOUR-REPO/actions/workflows/ci.yml/badge.svg)
+
+Audit analytics tooling that flags suspicious transactions in an accounts-payable ledger. It runs four checks an auditor would run by hand (duplicate payments, round-number payments, per-vendor statistical outliers, and Benford's Law deviations), stores the ledger in PostgreSQL, serves the results through a REST API, and shows them in a small web UI.
+
+<!-- Add a screenshot of the running UI here: ![UI screenshot](docs/screenshot.png) -->
+
+## Why this project
+
+Most fraud and error review starts the same way: someone scans a ledger for payments that look off. This project turns that scan into tested, repeatable code. It is also a test of engineering fundamentals: typed Python, SQL, a REST API, a TypeScript front end, containers for the database, and CI.
+
+To measure whether the checks work, the repo includes a generator that builds a synthetic ledger with **known, planted anomalies** and an answer key, so each rule's recall can be checked instead of guessed.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    UI["React + TypeScript<br/>table and chart"] -->|HTTP JSON| API[FastAPI]
+    CSV[Ledger CSV] -->|POST /upload| API
+    API --> Rules["Rules<br/>duplicates, round numbers,<br/>outliers, Benford"]
+    API --> DB[(PostgreSQL)]
+```
+
+- **Rules** (`backend/app/rules/`) are pure functions: data in, flags out. They know nothing about the database or the web, which keeps them easy to test.
+- **Combiner** (`backend/app/anomalies.py`) adapts each rule's different output into one common shape.
+- **Ingest** (`backend/app/ingest.py`) validates uploaded CSV text before anything is stored.
+- **API** (`backend/app/api/routes.py`) is a thin layer over the database and the rules.
+- **Front end** (`frontend/`) is a Vite + React + TypeScript page with a sortable table and a chart.
+
+## The checks
+
+| Rule | What it catches | Notes |
+|---|---|---|
+| Duplicates | Same vendor, amount, and date appearing more than once | Vendor names are normalized (case and whitespace). Hash-based, O(n); a naive O(n²) version is kept for comparison and tested to agree. |
+| Round numbers | Amounts that are exact multiples of 1,000, 500, or 100 (minimum 500) | A weak signal alone; most useful combined with other rules. |
+| Outliers | Amounts outside a vendor's own IQR fences (Q1 − 1.5 × IQR, Q3 + 1.5 × IQR) | Per-vendor baselines; vendors with fewer than 5 transactions are skipped. The multiplier is configurable. |
+| Benford's Law | Leading-digit distribution that deviates from the expected pattern | A dataset-level signal, not a per-transaction flag. Reports chi-square and MAD (Nigrini's thresholds). Needs at least 100 amounts. |
+
+## What the checks find
+
+The sample ledger has 1,990 transactions across 17 vendors, with 180 anomalous rows planted: 8 duplicates, 12 round-number payments, 10 outliers, and 150 payments from one vendor clustered just under a 5,000 approval limit.
+
+| Check | Result on the sample ledger |
+|---|---|
+| Duplicates | 8 of 8 planted duplicates found, no false positives |
+| Round numbers | 12 of 12 planted payments found, no false positives |
+| Outliers | 10 of 10 planted outliers found, among 39 flagged. The other 29 are natural tail values: amounts are right-skewed, so a 1.5 × IQR fence flags legitimate large payments. |
+| Benford (whole ledger) | "Acceptable" without the suspicious vendor (MAD 0.0115); "marginal" and flagged with it (MAD 0.0143) |
+
+The suspicious vendor's payments are individually unremarkable, so the outlier rule does not catch them. The digit pattern does. That is the case for running several different checks.
+
+## Quick start
+
+Requirements: Docker, Python 3.11+, Node 20.19+ or 22.12+.
+
+```bash
+# 1. Database (from the repo root)
+cp .env.example .env          # optional; defaults work for local development
+docker compose up -d
+
+# 2. Backend
+python3 -m venv .venv
+source .venv/bin/activate
+cd backend
+pip install -e ".[dev]"
+python -m app.db              # loads data/sample_ledger.csv into Postgres
+uvicorn app.main:app --reload # API at http://localhost:8000, docs at /docs
+
+# 3. Front end (in a second terminal)
+cd frontend
+npm install
+npm run dev                   # UI at http://localhost:5173
+```
+
+If you changed the database credentials in `.env`, set `DATABASE_URL` to match, for example `postgresql://USER:PASSWORD@localhost:5432/DB`.
+
+To regenerate the sample data (the output is deterministic):
+
+```bash
+cd backend
+python scripts/generate_ledger.py
+```
+
+This writes `data/sample_ledger.csv` and `data/planted_anomalies.csv` (the answer key).
+
+## API
+
+| Endpoint | Description |
+|---|---|
+| `GET /health` | Liveness check |
+| `GET /transactions` | List transactions. Filters: `vendor`, `start`, `end`, `limit` |
+| `GET /anomalies` | Flagged transactions, one entry per rule that flagged them. Filters: `rule` (repeatable), `vendor`, `start`, `end`, `limit` |
+| `GET /anomalies/benford` | Benford's Law test on all amounts, or one vendor's (`?vendor=`) |
+| `POST /upload` | Upload a ledger CSV (`id, vendor, amount, posted`) |
+
+Interactive documentation is generated at `/docs`. Amounts are returned as strings so money never passes through floating point.
+
+Uploads are validated in full before anything is stored. If any row is bad, nothing is inserted and the response lists up to 10 problems with line numbers (for example `line 7: amount must be a number`). Rows whose id already exists are skipped, not overwritten, and counted in the response.
+
+## Project structure
+
+```
+.
+├── .github/workflows/ci.yml     # lint, type check, and test both halves
+├── backend/
+│   ├── app/
+│   │   ├── main.py              # FastAPI app and CORS
+│   │   ├── models.py            # Transaction dataclass
+│   │   ├── db.py                # Postgres access and CSV loading
+│   │   ├── ingest.py            # CSV parsing and validation
+│   │   ├── anomalies.py         # combines the rules into one shape
+│   │   ├── api/routes.py        # endpoints
+│   │   └── rules/               # duplicates, round_numbers, outliers, benford
+│   ├── scripts/generate_ledger.py
+│   ├── sql/                     # schema.sql, queries.sql
+│   ├── tests/
+│   └── pyproject.toml
+├── frontend/
+│   └── src/                     # api.ts, App.tsx, components/
+├── data/                        # sample ledger and answer key
+└── docker-compose.yaml          # PostgreSQL
+```
+
+## Development
+
+Backend, from `backend/` with the virtual environment active:
+
+```bash
+pytest                # tests
+ruff check .          # lint
+ruff format --check . # formatting
+mypy app              # strict type checking
+```
+
+Front end, from `frontend/`:
+
+```bash
+npm run lint
+npm run build         # runs the TypeScript compiler
+```
+
+CI runs all of the above on every push and pull request. The API tests stub the database layer, so CI needs no database.
+
+## Design decisions
+
+- **Exact money arithmetic.** Amounts are `Decimal` in Python and `NUMERIC(12,2)` in Postgres, never floats, and the API sends them as strings.
+- **Pure rules, thin edges.** Rules take plain data and return plain results. The database, API, and tests all use the same functions.
+- **Rules run on the full ledger.** Filters in `/anomalies` narrow the flagged results after detection. Filtering first would shift each vendor's baseline and split duplicate pairs.
+- **Duplicates reported once.** The later transaction of each pair is flagged and points at the earliest copy, so the original is not flagged as its own duplicate.
+- **Test-first rules.** Each rule has tests covering its boundaries, such as the minimum group size and zero-spread vendors.
+- **Parameterized SQL only.** Query values are never built into SQL strings.
+- **All-or-nothing uploads.** A bad row rejects the whole file, so the database is never left half-loaded.
+
+## Known limitations
+
+- **Skewed data and the 1.5 multiplier.** Payment amounts are right-skewed, so the standard 1.5 × IQR fence flags extra legitimate payments (29 of 39 on the sample ledger). A higher multiplier or an IQR on log amounts would reduce this.
+- **Zero-spread vendors.** A vendor that always charges exactly the same amount is flagged the first time it charges one cent more. That may be useful or too sensitive, depending on the data.
+- **Benford needs breadth.** It is reliable on large, wide-ranging populations, and not on one vendor's narrow price range. Run per vendor, it flags most vendors on the sample ledger. It also does not apply to fixed-price or assigned-number data.
+- **Quartile methods differ.** Python's `statistics.quantiles` defaults to the exclusive method, while PostgreSQL's `PERCENTILE_CONT` interpolates like the inclusive method, so borderline results can differ between the Python rule and the SQL version in `backend/sql/queries.sql`.
+- **Upload ids come from the CSV.** Rows whose id already exists are skipped, so uploading a different ledger that reuses ids will skip those rows (the response reports the count). Database-assigned ids with an upload batch column would be sturdier.
+- **Small API limits.** `/anomalies` returns at most 1,000 rows per request, the vendor filter matches the stored name exactly, and there is no authentication.
+- **Local development only.** CORS allows the local Vite server, and only the database runs in Docker so far.
+
+## Roadmap
+
+- Dockerfiles for the API and front end, and a full `docker compose up`
+- Deploy to a cloud platform
+- Align the Python and SQL outlier results and document the comparison
+- Per-rule counts from a summary endpoint, instead of counting in the browser
+- Expose the checks as tools through an MCP server so an AI agent can query them, with a small evaluation set to measure answer quality
