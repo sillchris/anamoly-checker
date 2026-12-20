@@ -42,9 +42,7 @@ def test_filters_are_passed_to_the_database_layer(monkeypatch):
 
     monkeypatch.setattr("app.api.routes.fetch_transactions", fake_fetch)
 
-    response = client.get(
-        "/transactions", params={"vendor": "Acme Corp", "start": "2026-01-01"}
-    )
+    response = client.get("/transactions", params={"vendor": "Acme Corp", "start": "2026-01-01"})
 
     assert response.status_code == 200
     assert response.json() == []
@@ -73,9 +71,7 @@ ANOMALY_SAMPLE = [
 
 
 def test_anomalies_combines_all_rules(monkeypatch):
-    monkeypatch.setattr(
-        "app.api.routes.fetch_transactions", lambda **kwargs: ANOMALY_SAMPLE
-    )
+    monkeypatch.setattr("app.api.routes.fetch_transactions", lambda **kwargs: ANOMALY_SAMPLE)
 
     response = client.get("/anomalies")
 
@@ -88,9 +84,7 @@ def test_anomalies_combines_all_rules(monkeypatch):
 
 
 def test_anomalies_can_be_limited_to_one_rule(monkeypatch):
-    monkeypatch.setattr(
-        "app.api.routes.fetch_transactions", lambda **kwargs: ANOMALY_SAMPLE
-    )
+    monkeypatch.setattr("app.api.routes.fetch_transactions", lambda **kwargs: ANOMALY_SAMPLE)
 
     response = client.get("/anomalies", params={"rule": "round_number"})
 
@@ -98,9 +92,7 @@ def test_anomalies_can_be_limited_to_one_rule(monkeypatch):
 
 
 def test_anomalies_can_be_filtered_by_date(monkeypatch):
-    monkeypatch.setattr(
-        "app.api.routes.fetch_transactions", lambda **kwargs: ANOMALY_SAMPLE
-    )
+    monkeypatch.setattr("app.api.routes.fetch_transactions", lambda **kwargs: ANOMALY_SAMPLE)
 
     response = client.get("/anomalies", params={"start": "2026-02-01"})
 
@@ -114,9 +106,7 @@ def test_anomalies_rejects_an_unknown_rule():
 
 
 def test_benford_needs_enough_data(monkeypatch):
-    monkeypatch.setattr(
-        "app.api.routes.fetch_transactions", lambda **kwargs: ANOMALY_SAMPLE
-    )
+    monkeypatch.setattr("app.api.routes.fetch_transactions", lambda **kwargs: ANOMALY_SAMPLE)
 
     response = client.get("/anomalies/benford")
 
