@@ -4,7 +4,7 @@
 
 Audit analytics tooling that flags suspicious transactions in an accounts-payable ledger. It runs four checks an auditor would run by hand (duplicate payments, round-number payments, per-vendor statistical outliers, and Benford's Law deviations), stores the ledger in PostgreSQL, serves the results through a REST API, and shows them in a small web UI.
 
-<!-- Add a screenshot of the running UI here: ![UI screenshot](docs/screenshot.png) -->
+![UI screenshot](docs/screenshot.png)
 
 ## Why this project
 
