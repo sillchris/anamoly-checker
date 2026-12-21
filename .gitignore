@@ -1,4 +1,50 @@
-.venv/
+# --- Python ---
 __pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test, type-check, and lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# --- Node / front end ---
+node_modules/
+frontend/dist/
+frontend/build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vite/
+
+# --- Secrets and local config ---
+.env
+.env.*
+!.env.example
+
+# --- Docker / local data ---
+docker-compose.override.yml
+pgdata/
+*.sqlite3
+*.db
+
+# --- Editors and OS ---
+.vscode/
+.idea/
+*.swp
 .DS_Store
-frontend/node_modules
+Thumbs.db
+
+# --- Logs ---
+*.log
