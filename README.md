@@ -1,6 +1,6 @@
 # Anomaly Checker
 
-![CI](https://github.com/YOUR-USERNAME/YOUR-REPO/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/sillchris/anamoly-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/sillchris/anamoly-checker/actions/workflows/ci.yml)
 
 Audit analytics tooling that flags suspicious transactions in an accounts-payable ledger. It runs four checks an auditor would run by hand (duplicate payments, round-number payments, per-vendor statistical outliers, and Benford's Law deviations), stores the ledger in PostgreSQL, serves the results through a REST API, and shows them in a small web UI.
 
@@ -8,7 +8,7 @@ Audit analytics tooling that flags suspicious transactions in an accounts-payabl
 
 ## Why this project
 
-Most fraud and error review starts the same way: someone scans a ledger for payments that look off. This project turns that scan into tested, repeatable code. It is also a test of engineering fundamentals: typed Python, SQL, a REST API, a TypeScript front end, containers for the database, and CI.
+Most fraud and error review starts the same way: someone scans a ledger for payments that look off. This project turns that scan into tested, repeatable code. It is also a test of engineering fundamentals: typed Python, SQL, a REST API, a TypeScript front end, containers, and CI.
 
 To measure whether the checks work, the repo includes a generator that builds a synthetic ledger with **known, planted anomalies** and an answer key, so each rule's recall can be checked instead of guessed.
 
@@ -52,12 +52,51 @@ The suspicious vendor's payments are individually unremarkable, so the outlier r
 
 ## Quick start
 
-Requirements: Docker, Python 3.11+, Node 20.19+ or 22.12+.
+### Option 1: Docker (one command)
+
+Requirements: Docker.
+
+```bash
+cp .env.example .env          # optional; defaults work for local development
+docker compose up --build     # starts the database, API, and web UI
+```
+
+Then, in a second terminal, load the sample ledger through the upload endpoint:
+
+```bash
+curl -F "file=@data/sample_ledger.csv" http://localhost:8000/upload
+```
+
+Open the UI at http://localhost:5173. The API is at http://localhost:8000, with interactive docs at `/docs`.
+
+#### Changing the API URL
+
+The front end is a static site, and Vite bakes the API address into it **at build time**, so it is not read when the page loads. The address must be one the *browser* can reach, which is why it is `http://localhost:8000` for local use and not the container name.
+
+To point the UI at a different API, such as a deployed one, change the build argument in `docker-compose.yaml` and rebuild:
+
+```yaml
+web:
+  build:
+    context: ./frontend
+    args:
+      VITE_API_URL: https://api.example.com
+```
+
+```bash
+docker compose up --build web
+```
+
+Without Docker, set `VITE_API_URL` in `frontend/.env.local` and restart `npm run dev` (Vite reads env files only at startup). The API must also allow the UI's address: the allowed origins are set in `backend/app/main.py` and currently cover only `http://localhost:5173` and `http://127.0.0.1:5173`.
+
+### Option 2: Run each part locally
+
+Requirements: Docker (for the database), Python 3.11+, Node 20.19+ or 22.12+.
 
 ```bash
 # 1. Database (from the repo root)
 cp .env.example .env          # optional; defaults work for local development
-docker compose up -d
+docker compose up -d db
 
 # 2. Backend
 python3 -m venv .venv
@@ -75,7 +114,9 @@ npm run dev                   # UI at http://localhost:5173
 
 If you changed the database credentials in `.env`, set `DATABASE_URL` to match, for example `postgresql://USER:PASSWORD@localhost:5432/DB`.
 
-To regenerate the sample data (the output is deterministic):
+### Regenerating the sample data
+
+The output is deterministic:
 
 ```bash
 cd backend
@@ -102,7 +143,7 @@ Uploads are validated in full before anything is stored. If any row is bad, noth
 
 ```
 .
-├── .github/workflows/ci.yml     # lint, type check, and test both halves
+├── .github/workflows/ci.yml     # lint, type check, test, and build both halves
 ├── backend/
 │   ├── app/
 │   │   ├── main.py              # FastAPI app and CORS
@@ -115,11 +156,13 @@ Uploads are validated in full before anything is stored. If any row is bad, noth
 │   ├── scripts/generate_ledger.py
 │   ├── sql/                     # schema.sql, queries.sql
 │   ├── tests/
+│   ├── Dockerfile
 │   └── pyproject.toml
 ├── frontend/
-│   └── src/                     # api.ts, App.tsx, components/
+│   ├── src/                     # api.ts, App.tsx, components/
+│   └── Dockerfile               # builds the site, serves it with nginx
 ├── data/                        # sample ledger and answer key
-└── docker-compose.yaml          # PostgreSQL
+└── docker-compose.yaml          # database, API, and web UI
 ```
 
 ## Development
@@ -151,6 +194,7 @@ CI runs all of the above on every push and pull request. The API tests stub the 
 - **Test-first rules.** Each rule has tests covering its boundaries, such as the minimum group size and zero-spread vendors.
 - **Parameterized SQL only.** Query values are never built into SQL strings.
 - **All-or-nothing uploads.** A bad row rejects the whole file, so the database is never left half-loaded.
+- **Runtime-only images.** The API image installs just the runtime dependencies, and the front end image ships only the built static files.
 
 ## Known limitations
 
@@ -159,12 +203,12 @@ CI runs all of the above on every push and pull request. The API tests stub the 
 - **Benford needs breadth.** It is reliable on large, wide-ranging populations, and not on one vendor's narrow price range. Run per vendor, it flags most vendors on the sample ledger. It also does not apply to fixed-price or assigned-number data.
 - **Quartile methods differ.** Python's `statistics.quantiles` defaults to the exclusive method, while PostgreSQL's `PERCENTILE_CONT` interpolates like the inclusive method, so borderline results can differ between the Python rule and the SQL version in `backend/sql/queries.sql`.
 - **Upload ids come from the CSV.** Rows whose id already exists are skipped, so uploading a different ledger that reuses ids will skip those rows (the response reports the count). Database-assigned ids with an upload batch column would be sturdier.
+- **API address is fixed at build time.** The front end needs a rebuild to point at a different API (see "Changing the API URL"), and the API's CORS list must include the UI's address.
 - **Small API limits.** `/anomalies` returns at most 1,000 rows per request, the vendor filter matches the stored name exactly, and there is no authentication.
-- **Local development only.** CORS allows the local Vite server, and only the database runs in Docker so far.
+- **Local use only so far.** The default database credentials, open database port, and localhost CORS settings are for development. A real deployment needs secrets management, a restricted database, and HTTPS.
 
 ## Roadmap
 
-- Dockerfiles for the API and front end, and a full `docker compose up`
 - Deploy to a cloud platform
 - Align the Python and SQL outlier results and document the comparison
 - Per-rule counts from a summary endpoint, instead of counting in the browser
