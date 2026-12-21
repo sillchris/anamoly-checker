@@ -1,6 +1,6 @@
 # Anomaly Checker
 
-![CI](https://github.com/YOUR-USERNAME/YOUR-REPO/actions/workflows/ci.yml/badge.svg)
+[![CI](https://github.com/sillchris/anamoly-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/sillchris/anamoly-checker/actions/workflows/ci.yml)
 
 Audit analytics tooling that flags suspicious transactions in an accounts-payable ledger. It runs four checks an auditor would run by hand (duplicate payments, round-number payments, per-vendor statistical outliers, and Benford's Law deviations), stores the ledger in PostgreSQL, serves the results through a REST API, and shows them in a small web UI.
 
