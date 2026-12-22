@@ -7,6 +7,8 @@ quartiles on a handful of values are not meaningful.
 
 Vendor names are normalized before grouping, so "Acme" and "  ACME " count as
 one vendor. Flags report the normalized (lowercase) name.
+
+Quartiles use the inclusive method so results match PostgreSQL's PERCENTILE_CONT
 """
 
 from __future__ import annotations
@@ -49,7 +51,7 @@ def find_outliers(
         if len(group) < min_group_size:
             continue
 
-        q1, _, q3 = quantiles([t.amount for t in group], n=4)
+        q1, _, q3 = quantiles([t.amount for t in group], n=4, method="inclusive")
         spread = (q3 - q1) * k
         lower, upper = q1 - spread, q3 + spread
 
