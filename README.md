@@ -34,7 +34,7 @@ flowchart LR
 |---|---|---|
 | Duplicates | Same vendor, amount, and date appearing more than once | Vendor names are normalized (case and whitespace). Hash-based, O(n); a naive O(n²) version is kept for comparison and tested to agree. |
 | Round numbers | Amounts that are exact multiples of 1,000, 500, or 100 (minimum 500) | A weak signal alone; most useful combined with other rules. |
-| Outliers | Amounts outside a vendor's own IQR fences (Q1 − 1.5 × IQR, Q3 + 1.5 × IQR) | Per-vendor baselines; vendors with fewer than 5 transactions are skipped. The multiplier is configurable. |
+| Outliers | Amounts outside a vendor's own IQR fences (Q1 − 1.5 × IQR, Q3 + 1.5 × IQR) | Per-vendor baselines; vendors with fewer than 5 transactions are skipped. The multiplier is configurable. Quartiles use the inclusive method, to match PostgreSQL. |
 | Benford's Law | Leading-digit distribution that deviates from the expected pattern | A dataset-level signal, not a per-transaction flag. Reports chi-square and MAD (Nigrini's thresholds). Needs at least 100 amounts. |
 
 ## What the checks find
@@ -45,10 +45,12 @@ The sample ledger has 1,990 transactions across 17 vendors, with 180 anomalous r
 |---|---|
 | Duplicates | 8 of 8 planted duplicates found, no false positives |
 | Round numbers | 12 of 12 planted payments found, no false positives |
-| Outliers | 10 of 10 planted outliers found, among 39 flagged. The other 29 are natural tail values: amounts are right-skewed, so a 1.5 × IQR fence flags legitimate large payments. |
+| Outliers | 10 of 10 planted outliers found, among 42 flagged. The other 32 are natural tail values: amounts are right-skewed, so a 1.5 × IQR fence flags legitimate large payments. |
 | Benford (whole ledger) | "Acceptable" without the suspicious vendor (MAD 0.0115); "marginal" and flagged with it (MAD 0.0143) |
 
 The suspicious vendor's payments are individually unremarkable, so the outlier rule does not catch them. The digit pattern does. That is the case for running several different checks.
+
+The outlier rule is implemented twice, in Python (`backend/app/rules/outliers.py`) and in SQL (`backend/sql/queries.sql`), and both flag the same 42 rows on the sample ledger. They first disagreed on 3 borderline rows, which turned out to be a difference in quartile method between the two languages, and aligning that fixed it.
 
 ## Quick start
 
@@ -162,6 +164,7 @@ Uploads are validated in full before anything is stored. If any row is bad, noth
 │   ├── src/                     # api.ts, App.tsx, components/
 │   └── Dockerfile               # builds the site, serves it with nginx
 ├── data/                        # sample ledger and answer key
+├── docs/                        # screenshot
 └── docker-compose.yaml          # database, API, and web UI
 ```
 
@@ -185,6 +188,12 @@ npm run build         # runs the TypeScript compiler
 
 CI runs all of the above on every push and pull request. The API tests stub the database layer, so CI needs no database.
 
+To run the SQL version of the outlier rule against the running database, from the repo root:
+
+```bash
+docker compose exec -T db psql -U anomaly -d anomaly < backend/sql/queries.sql
+```
+
 ## Design decisions
 
 - **Exact money arithmetic.** Amounts are `Decimal` in Python and `NUMERIC(12,2)` in Postgres, never floats, and the API sends them as strings.
@@ -198,10 +207,10 @@ CI runs all of the above on every push and pull request. The API tests stub the 
 
 ## Known limitations
 
-- **Skewed data and the 1.5 multiplier.** Payment amounts are right-skewed, so the standard 1.5 × IQR fence flags extra legitimate payments (29 of 39 on the sample ledger). A higher multiplier or an IQR on log amounts would reduce this.
+- **Skewed data and the 1.5 multiplier.** Payment amounts are right-skewed, so the standard 1.5 × IQR fence flags extra legitimate payments (32 of 42 on the sample ledger). A higher multiplier or an IQR on log amounts would reduce this.
 - **Zero-spread vendors.** A vendor that always charges exactly the same amount is flagged the first time it charges one cent more. That may be useful or too sensitive, depending on the data.
 - **Benford needs breadth.** It is reliable on large, wide-ranging populations, and not on one vendor's narrow price range. Run per vendor, it flags most vendors on the sample ledger. It also does not apply to fixed-price or assigned-number data.
-- **Quartile methods differ.** Python's `statistics.quantiles` defaults to the exclusive method, while PostgreSQL's `PERCENTILE_CONT` interpolates like the inclusive method, so borderline results can differ between the Python rule and the SQL version in `backend/sql/queries.sql`.
+- **Quartile method must match across implementations.** Python's `statistics.quantiles` defaults to the exclusive method, while PostgreSQL's `PERCENTILE_CONT` interpolates like the inclusive method. The Python rule uses `method="inclusive"` so the two agree. With the default, three borderline rows on the sample ledger were flagged by SQL but not by Python.
 - **Upload ids come from the CSV.** Rows whose id already exists are skipped, so uploading a different ledger that reuses ids will skip those rows (the response reports the count). Database-assigned ids with an upload batch column would be sturdier.
 - **API address is fixed at build time.** The front end needs a rebuild to point at a different API (see "Changing the API URL"), and the API's CORS list must include the UI's address.
 - **Small API limits.** `/anomalies` returns at most 1,000 rows per request, the vendor filter matches the stored name exactly, and there is no authentication.
@@ -210,6 +219,5 @@ CI runs all of the above on every push and pull request. The API tests stub the 
 ## Roadmap
 
 - Deploy to a cloud platform
-- Align the Python and SQL outlier results and document the comparison
 - Per-rule counts from a summary endpoint, instead of counting in the browser
 - Expose the checks as tools through an MCP server so an AI agent can query them, with a small evaluation set to measure answer quality
