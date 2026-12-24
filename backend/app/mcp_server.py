@@ -122,7 +122,7 @@ def _vendors_most_off_benford(
             names.setdefault(key, t.vendor)
             amounts.setdefault(key, []).append(t.amount)
 
-    results = []
+    results: list[dict[str, Any]] = []
     for key, values in amounts.items():
         try:
             result = benford_test(values)
