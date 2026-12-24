@@ -11,6 +11,7 @@ from __future__ import annotations
 
 from collections import Counter
 from datetime import date
+from decimal import Decimal
 from typing import Any
 
 from mcp.server.fastmcp import FastMCP
@@ -101,6 +102,45 @@ def build_outlier_report(
     return build_anomaly_report(txns, "outlier", vendor, start_date, end_date, limit)
 
 
+def build_vendor_report(rows: list[tuple[str, int]]) -> dict[str, Any]:
+    """List vendors with their transaction counts, plus the total (models miscount long lists)."""
+    return {
+        "total_vendors": len(rows),
+        "vendors": [{"vendor": name, "transactions": count} for name, count in rows],
+    }
+
+
+def _vendors_most_off_benford(
+    txns: list[Transaction], start: date | None, end: date | None
+) -> list[dict[str, Any]]:
+    """Per-vendor Benford results, worst first, for vendors with enough payments to test."""
+    names: dict[str, str] = {}
+    amounts: dict[str, list[Decimal]] = {}
+    for t in txns:
+        if (start is None or t.posted >= start) and (end is None or t.posted <= end):
+            key = normalize_vendor(t.vendor)
+            names.setdefault(key, t.vendor)
+            amounts.setdefault(key, []).append(t.amount)
+
+    results: list[dict[str, Any]] = []
+    for key, values in amounts.items():
+        try:
+            result = benford_test(values)
+        except ValueError:
+            continue  # too few payments to test this vendor
+        results.append(
+            {
+                "vendor": names[key],
+                "sample_size": result.sample_size,
+                "conformity": result.conformity,
+                "flagged": result.flagged,
+                "mad": round(result.mad, 4),
+            }
+        )
+    results.sort(key=lambda r: r["mad"], reverse=True)
+    return results[:3]
+
+
 def build_benford_report(
     txns: list[Transaction],
     vendor: str | None = None,
@@ -135,7 +175,7 @@ def build_benford_report(
         }
         for d in range(1, 10)
     ]
-    return {
+    report: dict[str, Any] = {
         "sample_size": result.sample_size,
         "conformity": result.conformity,
         "flagged": result.flagged,
@@ -146,18 +186,22 @@ def build_benford_report(
             digits, key=lambda row: row["observed_pct"] - row["expected_pct"]
         )["digit"],
     }
+    if wanted is None:
+        report["vendors_most_off_benford"] = _vendors_most_off_benford(txns, start, end)
+    return report
 
 
 @mcp.tool()
-def list_vendors() -> list[dict[str, str | int]]:
+def list_vendors() -> dict[str, Any]:
     """List every vendor in the ledger with its number of transactions.
 
     Call this first to discover the exact vendor names other tools accept.
-    Names are returned as stored (original case and spacing).
+    Returns total_vendors (the number of vendors) and vendors (each with its name and
+    transaction count). Names are returned as stored (original case and spacing).
     """
     with get_connection() as conn, conn.cursor() as cur:
         cur.execute("SELECT vendor, COUNT(*) FROM transactions GROUP BY vendor ORDER BY vendor")
-        return [{"vendor": str(row[0]), "transactions": int(row[1])} for row in cur.fetchall()]
+        return build_vendor_report([(str(row[0]), int(row[1])) for row in cur.fetchall()])
 
 
 @mcp.tool()
@@ -177,7 +221,10 @@ def find_outliers(
     Arguments, all optional:
     - vendor: a vendor name such as "Atlas Freight" (case does not matter). Use
       list_vendors to see valid names. Omit it to search every vendor.
-    - start_date, end_date: inclusive YYYY-MM-DD bounds on the payment date.
+    - start_date: only payments posted on or after this YYYY-MM-DD date. Leave it out
+      for no lower limit.
+    - end_date: only payments posted on or before this YYYY-MM-DD date. Leave it out
+      for no upper limit. For "after July 1", set start_date only.
     - limit: how many flagged payments to return, 1 to 100 (default 20).
 
     Returns total_flagged (the full count, even if the list is cut off by limit),
@@ -209,7 +256,10 @@ def find_duplicates(
     Arguments, all optional:
     - vendor: a vendor name such as "Atlas Freight" (case does not matter). Use
       list_vendors to see valid names. Omit it to search every vendor.
-    - start_date, end_date: inclusive YYYY-MM-DD bounds on the payment date.
+    - start_date: only payments posted on or after this YYYY-MM-DD date. Leave it out
+      for no lower limit.
+    - end_date: only payments posted on or before this YYYY-MM-DD date. Leave it out
+      for no upper limit. For "after July 1", set start_date only.
     - limit: how many flagged payments to return, 1 to 100 (default 20).
 
     Returns total_flagged (the full count, even if the list is cut off by limit),
@@ -241,7 +291,10 @@ def find_round_numbers(
     Arguments, all optional:
     - vendor: a vendor name such as "Atlas Freight" (case does not matter). Use
       list_vendors to see valid names. Omit it to search every vendor.
-    - start_date, end_date: inclusive YYYY-MM-DD bounds on the payment date.
+    - start_date: only payments posted on or after this YYYY-MM-DD date. Leave it out
+      for no lower limit.
+    - end_date: only payments posted on or before this YYYY-MM-DD date. Leave it out
+      for no upper limit. For "after July 1", set start_date only.
     - limit: how many flagged payments to return, 1 to 100 (default 20).
 
     Returns total_flagged (the full count, even if the list is cut off by limit),
@@ -272,16 +325,21 @@ def run_benford_test(
     Arguments, all optional:
     - vendor: a vendor name such as "Atlas Freight" (case does not matter). Use
       list_vendors to see valid names. Omit it to test the whole ledger.
-    - start_date, end_date: inclusive YYYY-MM-DD bounds on the payment date.
+    - start_date: only payments posted on or after this YYYY-MM-DD date. Leave it out
+      for no lower limit.
+    - end_date: only payments posted on or before this YYYY-MM-DD date. Leave it out
+      for no upper limit. For "after July 1", set start_date only.
 
     Returns sample_size, conformity ("close", "acceptable", "marginal" or
     "nonconforming", from Nigrini's MAD thresholds), flagged (true when conformity
     is marginal or nonconforming and chi-square is above its 5% critical value),
     mad, chi_square, a digits table (observed vs expected percent for digits 1 to
-    9), and most_over_represented_digit.
+    9), and most_over_represented_digit. When no vendor is given it also returns
+    vendors_most_off_benford: up to 3 vendors with at least 100 payments, worst first,
+    each with its own conformity, flagged and mad. Use it to see which vendor is behind a
+    ledger-wide result, without testing every vendor one by one.
 
-    Needs at least 100 non-zero amounts, otherwise it returns an error. If the whole
-    ledger is flagged, run it per vendor to find which vendor drives the result.
+    Needs at least 100 non-zero amounts, otherwise it returns an error.
     A flag means the pattern is unusual, not that anyone did something wrong.
     """
     return build_benford_report(fetch_transactions(), vendor, start_date, end_date)

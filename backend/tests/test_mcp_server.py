@@ -142,3 +142,46 @@ def test_benford_unknown_vendor():
 
     with pytest.raises(ValueError, match="list_vendors"):
         build_benford_report(make_ledger(), vendor="Nobody Inc")
+
+
+def test_vendor_report_includes_the_total():
+    from app.mcp_server import build_vendor_report
+
+    report = build_vendor_report([("Acme", 2), ("Zed", 3)])
+
+    assert report["total_vendors"] == 2
+    assert report["vendors"] == [
+        {"vendor": "Acme", "transactions": 2},
+        {"vendor": "Zed", "transactions": 3},
+    ]
+
+
+def test_ledger_wide_benford_names_the_vendor_that_is_off():
+    from app.mcp_server import build_benford_report
+
+    natural = [
+        Transaction(
+            i, "Natural Co", Decimal(str(round(10 ** (1 + 2 * i / 301), 2))), date(2026, 1, 1)
+        )
+        for i in range(300)
+    ]
+    rigged = [
+        Transaction(1000 + i, "Rigged Co", Decimal(f"4{800 + i}.10"), date(2026, 1, 1))
+        for i in range(120)
+    ]
+    report = build_benford_report(natural + rigged)
+
+    worst = report["vendors_most_off_benford"][0]
+    assert worst["vendor"] == "Rigged Co"
+    assert worst["flagged"] is True
+
+
+def test_single_vendor_benford_has_no_breakdown():
+    from app.mcp_server import build_benford_report
+
+    txns = [
+        Transaction(i, "Big Co", Decimal(f"{1 + i % 9}{i % 7}0.55"), date(2026, 1, 1))
+        for i in range(200)
+    ]
+
+    assert "vendors_most_off_benford" not in build_benford_report(txns, vendor="Big Co")

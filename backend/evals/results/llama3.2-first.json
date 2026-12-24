@@ -1,0 +1,90 @@
+{
+  "model": "llama3.2",
+  "num_ctx": 8192,
+  "results": [
+    {
+      "id": "benford_vendor",
+      "prompt": "Run the first-digit (Benford) test on Fabrico Supplies. Does it pass or fail?",
+      "passed": true,
+      "answer_ok": true,
+      "tool_ok": true,
+      "tools_called": [
+        "run_benford_test"
+      ],
+      "steps": 2,
+      "stop_reason": "answered",
+      "seconds": 13.9,
+      "answer": "The Benford test on Fabrico Supplies has failed. The most over-represented digit is 4, with an observed percentage of 100.0%, which is significantly higher than the expected percentage of 9.7%.",
+      "meta": [
+        {
+          "done_reason": "stop",
+          "thinking_chars": 0,
+          "prompt_tokens": 1745,
+          "reply_tokens": 22
+        },
+        {
+          "done_reason": "stop",
+          "thinking_chars": 0,
+          "prompt_tokens": 522,
+          "reply_tokens": 47
+        }
+      ]
+    },
+    {
+      "id": "duplicate_lookup",
+      "prompt": "Which payment is a duplicate of transaction 1176?",
+      "passed": true,
+      "answer_ok": true,
+      "tool_ok": true,
+      "tools_called": [
+        "find_duplicates"
+      ],
+      "steps": 2,
+      "stop_reason": "answered",
+      "seconds": 6.0,
+      "answer": "The duplicate payment of transaction 1176 is transaction 1179, which is also a payment to \"Greenfield Utilities\" for an amount of $636.77, posted on 2025-08-11.",
+      "meta": [
+        {
+          "done_reason": "stop",
+          "thinking_chars": 0,
+          "prompt_tokens": 1736,
+          "reply_tokens": 37
+        },
+        {
+          "done_reason": "stop",
+          "thinking_chars": 0,
+          "prompt_tokens": 703,
+          "reply_tokens": 45
+        }
+      ]
+    },
+    {
+      "id": "round_vendor",
+      "prompt": "How many exact round-number payments does Cobalt Security have, and for what amount?",
+      "passed": true,
+      "answer_ok": true,
+      "tool_ok": true,
+      "tools_called": [
+        "find_round_numbers"
+      ],
+      "steps": 2,
+      "stop_reason": "answered",
+      "seconds": 4.2,
+      "answer": "Cobalt Security has 4 exact round-number payments, all for $2000.00.",
+      "meta": [
+        {
+          "done_reason": "stop",
+          "thinking_chars": 0,
+          "prompt_tokens": 1742,
+          "reply_tokens": 38
+        },
+        {
+          "done_reason": "stop",
+          "thinking_chars": 0,
+          "prompt_tokens": 445,
+          "reply_tokens": 21
+        }
+      ]
+    }
+  ]
+}
